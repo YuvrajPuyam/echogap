@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "echogap"
-version = "0.1.0"
+version = "0.3.0"
 description = "Detector-agreement benchmark for neural lidar re-simulation (SplatAD / NeuRAD on PandaSet)"
 readme = "README.md"
 license = {text = "Apache-2.0"}
@@ -15,11 +15,22 @@ dependencies = ["numpy", "scipy", "matplotlib"]
 [project.optional-dependencies]
 render = ["torch"]        # plus neurad-studio with the get_outputs_for_lidar fix (PR #93)
 detect = ["mmdet3d>=1.4"] # plus mmcv/mmdet matching your torch/CUDA
+test = ["pytest"]
+gt = ["pandas"]      # plus PandaSet files for the scenes you score
 
 [project.scripts]
 echogap-render = "echogap.render:main"
 echogap-detect = "echogap.detect:main"
 echogap-aggregate = "echogap.aggregate:main"
+echogap-compare = "echogap.compare:main"
+echogap-gt = "echogap.gt:main"
+echogap-diagnose = "echogap.diagnose:main"
+echogap-queries = "echogap.submission:main_queries"
+echogap-validate = "echogap.submission:main_validate"
+echogap-baseline = "echogap.submission:main_baseline"
+echogap-ft = "echogap.ftdata:main"
+echogap-ft-score = "echogap.ftap:main"
+echogap-prep = "echogap.prep:main"
 
 [tool.setuptools.packages.find]
 include = ["echogap*"]
