@@ -5,7 +5,8 @@
   echogap-prep neighbour  <pandaset_root> <out_dir> [--scenes ...]          nearest training frame, moved into the eval frame
   echogap-prep swap       <real_dir> <render_dir> <out_dir>                 channel-swap hybrids (true pose only)
 
-Noise floor (re-implemented from the v0.2 description; the original script was lost): each real point
+Legacy noise control only. The defaults are historical settings, not a measured range error.
+For calibrated trials use scripts/prepare_fidelity.py. Each real point
 moves along its ray by N(0, noise_m); 'floorB' also drops a random `drop` share of points. Seeded.
 Channel swap: every rendered point is paired with its nearest real point (same scan, true pose):
   swapA = real geometry + intensity of the nearest rendered point

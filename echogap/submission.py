@@ -17,6 +17,7 @@ from echogap.gt import eval_frames, lidar_to_world, not_ego
 
 SCENES = ("001", "011", "016", "028", "053", "063", "084", "106", "123", "158")
 OFFSETS = ((0.0, 0.0, 0.0), (0.0, 1.0, 0.0), (0.0, 2.0, 0.0), (0.0, 3.0, 0.0), (0.0, 0.0, 1.0))
+SIDEWAYS = tuple((float(dx), 0.0, 0.0) for dx in (0, 1, -1, 2, -2, 3, -3))
 FORMAT_VERSION = "1"
 REQUIRED_MANIFEST = {"method": str, "format_version": str, "beam_pattern": str, "uses_gt_actor_boxes": bool}
 BEAM_PATTERNS = ("real", "own")
@@ -114,8 +115,10 @@ def main_queries(argv=None):
     ap.add_argument("out")
     ap.add_argument("--scenes", nargs="+", default=list(SCENES))
     ap.add_argument("--scans", type=int, default=10)
+    ap.add_argument("--sideways", action="store_true",
+                    help="Recorded pose plus 1, 2 and 3 m to both sides on lidar x. Positive x is left.")
     a = ap.parse_args(argv)
-    q = make_queries(a.pandaset_root, a.scenes, a.scans)
+    q = make_queries(a.pandaset_root, a.scenes, a.scans, SIDEWAYS if a.sideways else OFFSETS)
     json.dump(q, open(a.out, "w"), indent=1)
     print(f"{len(q['queries'])} queries -> {a.out}")
 

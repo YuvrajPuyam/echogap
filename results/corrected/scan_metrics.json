@@ -1,0 +1,3906 @@
+{
+  "scans": [
+    {
+      "valid_rays": 114025,
+      "gt_returns": 105889,
+      "shared_returns": 104342,
+      "missed_returns": 1547,
+      "false_returns": 2090,
+      "drop_given_return": 0.014609638394922986,
+      "ray_accuracy": 0.9681034860776145,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.014530041255056858,
+      "model_mean_squared_relative": 0.017366537788021618,
+      "intensity_rmse": 0.08312561669283199,
+      "absolute_median_m": 0.12054061889648438,
+      "shared_absolute_median_m": 0.11898183822631836,
+      "scene": "001",
+      "scan": 0,
+      "frame": 1,
+      "real_points": 105889,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.17640273731621423,
+          "realized_median_m": 0.11958885192871094,
+          "realized_drop": 0.015034611716042257
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.17640273731621423,
+          "realized_median_m": 0.11841440200805664,
+          "realized_drop": 0.014619082246503434
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.17640273731621423,
+          "realized_median_m": 0.11839771270751953,
+          "realized_drop": 0.015034611716042257
+        }
+      ]
+    },
+    {
+      "valid_rays": 114002,
+      "gt_returns": 105408,
+      "shared_returns": 104039,
+      "missed_returns": 1369,
+      "false_returns": 2090,
+      "drop_given_return": 0.012987629022465088,
+      "ray_accuracy": 0.9696584270451396,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.012601207010447979,
+      "model_mean_squared_relative": 0.018066954253986044,
+      "intensity_rmse": 0.08404891617794044,
+      "absolute_median_m": 0.11225509643554688,
+      "shared_absolute_median_m": 0.11084747314453125,
+      "scene": "001",
+      "scan": 1,
+      "frame": 3,
+      "real_points": 105408,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.16434270959982217,
+          "realized_median_m": 0.11127281188964844,
+          "realized_drop": 0.013224802671523928
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.16434270959982217,
+          "realized_median_m": 0.11147403717041016,
+          "realized_drop": 0.013272237401335762
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.16434270959982217,
+          "realized_median_m": 0.11077356338500977,
+          "realized_drop": 0.012987629022465086
+        }
+      ]
+    },
+    {
+      "valid_rays": 113977,
+      "gt_returns": 105100,
+      "shared_returns": 103674,
+      "missed_returns": 1426,
+      "false_returns": 2116,
+      "drop_given_return": 0.013568030447193149,
+      "ray_accuracy": 0.9689235547522745,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.013013256713747978,
+      "model_mean_squared_relative": 0.009807325275886632,
+      "intensity_rmse": 0.08371558256495842,
+      "absolute_median_m": 0.11407899856567383,
+      "shared_absolute_median_m": 0.11258792877197266,
+      "scene": "001",
+      "scan": 2,
+      "frame": 5,
+      "real_points": 105100,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.16692311297427737,
+          "realized_median_m": 0.11264228820800781,
+          "realized_drop": 0.01359657469077069
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.16692311297427737,
+          "realized_median_m": 0.1122751235961914,
+          "realized_drop": 0.014367269267364424
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.16692311297427737,
+          "realized_median_m": 0.112945556640625,
+          "realized_drop": 0.013425309229305404
+        }
+      ]
+    },
+    {
+      "valid_rays": 113932,
+      "gt_returns": 104752,
+      "shared_returns": 103161,
+      "missed_returns": 1591,
+      "false_returns": 2180,
+      "drop_given_return": 0.0151882541622117,
+      "ray_accuracy": 0.9669013095530667,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.013167322613298893,
+      "model_mean_squared_relative": 0.01589422725332544,
+      "intensity_rmse": 0.0815632061291981,
+      "absolute_median_m": 0.11474943161010742,
+      "shared_absolute_median_m": 0.11300468444824219,
+      "scene": "001",
+      "scan": 3,
+      "frame": 7,
+      "real_points": 104752,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.16754099586448937,
+          "realized_median_m": 0.11239385604858398,
+          "realized_drop": 0.015875591874140782
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.16754099586448937,
+          "realized_median_m": 0.11297464370727539,
+          "realized_drop": 0.014930502520238309
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.16754099586448937,
+          "realized_median_m": 0.11293411254882812,
+          "realized_drop": 0.015216893233542028
+        }
+      ]
+    },
+    {
+      "valid_rays": 113967,
+      "gt_returns": 104513,
+      "shared_returns": 103012,
+      "missed_returns": 1501,
+      "false_returns": 2016,
+      "drop_given_return": 0.014361849722044148,
+      "ray_accuracy": 0.9691401897040371,
+      "threshold_ties": 5,
+      "model_median_squared_m2": 0.011918704956769943,
+      "model_mean_squared_relative": 0.007095464165459835,
+      "intensity_rmse": 0.08032821309478447,
+      "absolute_median_m": 0.10917282104492188,
+      "shared_absolute_median_m": 0.10748934745788574,
+      "scene": "001",
+      "scan": 4,
+      "frame": 9,
+      "real_points": 104513,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1593639450067809,
+          "realized_median_m": 0.1072683334350586,
+          "realized_drop": 0.014237463282079754
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1593639450067809,
+          "realized_median_m": 0.1077117919921875,
+          "realized_drop": 0.01419919053132146
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1593639450067809,
+          "realized_median_m": 0.10716819763183594,
+          "realized_drop": 0.01403653134059879
+        }
+      ]
+    },
+    {
+      "valid_rays": 113917,
+      "gt_returns": 104592,
+      "shared_returns": 103045,
+      "missed_returns": 1547,
+      "false_returns": 2315,
+      "drop_given_return": 0.014790806180204986,
+      "ray_accuracy": 0.9660981240727898,
+      "threshold_ties": 0,
+      "model_median_squared_m2": 0.01426775474101305,
+      "model_mean_squared_relative": 0.015551164215879197,
+      "intensity_rmse": 0.08657640048803095,
+      "absolute_median_m": 0.11945152282714844,
+      "shared_absolute_median_m": 0.11785888671875,
+      "scene": "001",
+      "scan": 5,
+      "frame": 11,
+      "real_points": 104592,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.17473784691981917,
+          "realized_median_m": 0.11816215515136719,
+          "realized_drop": 0.014618708887869092
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.17473784691981917,
+          "realized_median_m": 0.11779403686523438,
+          "realized_drop": 0.014714318494722378
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.17473784691981917,
+          "realized_median_m": 0.11793375015258789,
+          "realized_drop": 0.014542221202386463
+        }
+      ]
+    },
+    {
+      "valid_rays": 113920,
+      "gt_returns": 104958,
+      "shared_returns": 103274,
+      "missed_returns": 1684,
+      "false_returns": 2327,
+      "drop_given_return": 0.01604451304331256,
+      "ray_accuracy": 0.9647910814606742,
+      "threshold_ties": 0,
+      "model_median_squared_m2": 0.01451992616057396,
+      "model_mean_squared_relative": 0.01995628543525221,
+      "intensity_rmse": 0.08528605460243681,
+      "absolute_median_m": 0.1204996109008789,
+      "shared_absolute_median_m": 0.11842536926269531,
+      "scene": "001",
+      "scan": 6,
+      "frame": 13,
+      "real_points": 104958,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1755777151962172,
+          "realized_median_m": 0.11805152893066406,
+          "realized_drop": 0.015348996741553766
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1755777151962172,
+          "realized_median_m": 0.1178131103515625,
+          "realized_drop": 0.016511366451342435
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1755777151962172,
+          "realized_median_m": 0.11812686920166016,
+          "realized_drop": 0.015739629185007376
+        }
+      ]
+    },
+    {
+      "valid_rays": 113971,
+      "gt_returns": 104812,
+      "shared_returns": 103403,
+      "missed_returns": 1409,
+      "false_returns": 2208,
+      "drop_given_return": 0.013443117200320574,
+      "ray_accuracy": 0.9682638565950987,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.012318473309278488,
+      "model_mean_squared_relative": 0.00848835562961638,
+      "intensity_rmse": 0.07663382212905118,
+      "absolute_median_m": 0.11098957061767578,
+      "shared_absolute_median_m": 0.10952377319335938,
+      "scene": "001",
+      "scan": 7,
+      "frame": 15,
+      "real_points": 104812,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.16238018911557897,
+          "realized_median_m": 0.10936355590820312,
+          "realized_drop": 0.013729343968247876
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.16238018911557897,
+          "realized_median_m": 0.10998058319091797,
+          "realized_drop": 0.013147349540128972
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.16238018911557897,
+          "realized_median_m": 0.10889434814453125,
+          "realized_drop": 0.013567148799755735
+        }
+      ]
+    },
+    {
+      "valid_rays": 114174,
+      "gt_returns": 104891,
+      "shared_returns": 103351,
+      "missed_returns": 1540,
+      "false_returns": 2460,
+      "drop_given_return": 0.014681907885328579,
+      "ray_accuracy": 0.964965754024559,
+      "threshold_ties": 4,
+      "model_median_squared_m2": 0.015344932675361633,
+      "model_mean_squared_relative": 0.010496982608572502,
+      "intensity_rmse": 0.08288909797984187,
+      "absolute_median_m": 0.12387466430664062,
+      "shared_absolute_median_m": 0.12199974060058594,
+      "scene": "001",
+      "scan": 8,
+      "frame": 17,
+      "real_points": 104891,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.18087708607153666,
+          "realized_median_m": 0.12207889556884766,
+          "realized_drop": 0.014557969701880946
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.18087708607153666,
+          "realized_median_m": 0.12168025970458984,
+          "realized_drop": 0.014434031518433477
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.18087708607153666,
+          "realized_median_m": 0.12192535400390625,
+          "realized_drop": 0.015082323554928445
+        }
+      ]
+    },
+    {
+      "valid_rays": 115489,
+      "gt_returns": 105057,
+      "shared_returns": 103512,
+      "missed_returns": 1545,
+      "false_returns": 3796,
+      "drop_given_return": 0.01470630229304092,
+      "ray_accuracy": 0.9537531712976993,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.01274657528847456,
+      "model_mean_squared_relative": 0.010832067406688795,
+      "intensity_rmse": 0.07836206457174943,
+      "absolute_median_m": 0.1129007339477539,
+      "shared_absolute_median_m": 0.1110987663269043,
+      "scene": "001",
+      "scan": 9,
+      "frame": 19,
+      "real_points": 105057,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1647152774295038,
+          "realized_median_m": 0.11060905456542969,
+          "realized_drop": 0.014696783650780088
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1647152774295038,
+          "realized_median_m": 0.11101341247558594,
+          "realized_drop": 0.014791970073388727
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1647152774295038,
+          "realized_median_m": 0.11100387573242188,
+          "realized_drop": 0.015353569966779945
+        }
+      ]
+    },
+    {
+      "valid_rays": 114508,
+      "gt_returns": 96173,
+      "shared_returns": 94753,
+      "missed_returns": 1420,
+      "false_returns": 2663,
+      "drop_given_return": 0.014765058800286984,
+      "ray_accuracy": 0.964343102665316,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.019900579005479813,
+      "model_mean_squared_relative": 0.04762698231193215,
+      "intensity_rmse": 0.07076360809957105,
+      "absolute_median_m": 0.1410694122314453,
+      "shared_absolute_median_m": 0.13931655883789062,
+      "scene": "011",
+      "scan": 0,
+      "frame": 1,
+      "real_points": 96173,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.20655103920762286,
+          "realized_median_m": 0.13903427124023438,
+          "realized_drop": 0.01443232508084391
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.20655103920762286,
+          "realized_median_m": 0.1391148567199707,
+          "realized_drop": 0.014785854657752173
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.20655103920762286,
+          "realized_median_m": 0.1392993927001953,
+          "realized_drop": 0.015534505526499154
+        }
+      ]
+    },
+    {
+      "valid_rays": 114251,
+      "gt_returns": 96021,
+      "shared_returns": 94689,
+      "missed_returns": 1332,
+      "false_returns": 2315,
+      "drop_given_return": 0.013871965507545225,
+      "ray_accuracy": 0.9680790540126564,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.017907679080963135,
+      "model_mean_squared_relative": 0.06582902936083788,
+      "intensity_rmse": 0.06259481904361217,
+      "absolute_median_m": 0.133819580078125,
+      "shared_absolute_median_m": 0.13240432739257812,
+      "scene": "011",
+      "scan": 1,
+      "frame": 3,
+      "real_points": 96021,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.19630294953197838,
+          "realized_median_m": 0.13166427612304688,
+          "realized_drop": 0.013892794284583565
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.19630294953197838,
+          "realized_median_m": 0.13122081756591797,
+          "realized_drop": 0.014132325220524655
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.19630294953197838,
+          "realized_median_m": 0.13242053985595703,
+          "realized_drop": 0.014288541048312342
+        }
+      ]
+    },
+    {
+      "valid_rays": 114328,
+      "gt_returns": 95793,
+      "shared_returns": 94418,
+      "missed_returns": 1375,
+      "false_returns": 2527,
+      "drop_given_return": 0.014353867192801144,
+      "ray_accuracy": 0.9658701280526205,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.017588406801223755,
+      "model_mean_squared_relative": 0.06307245503194887,
+      "intensity_rmse": 0.06510286265947973,
+      "absolute_median_m": 0.13262128829956055,
+      "shared_absolute_median_m": 0.13122057914733887,
+      "scene": "011",
+      "scan": 2,
+      "frame": 5,
+      "real_points": 95793,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.19454792175743454,
+          "realized_median_m": 0.13126754760742188,
+          "realized_drop": 0.015189001284018677
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.19454792175743454,
+          "realized_median_m": 0.13157939910888672,
+          "realized_drop": 0.01451045483490443
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.19454792175743454,
+          "realized_median_m": 0.13193130493164062,
+          "realized_drop": 0.014426941425782713
+        }
+      ]
+    },
+    {
+      "valid_rays": 114152,
+      "gt_returns": 95710,
+      "shared_returns": 94344,
+      "missed_returns": 1366,
+      "false_returns": 2329,
+      "drop_given_return": 0.014272280848396197,
+      "ray_accuracy": 0.9676308781274091,
+      "threshold_ties": 4,
+      "model_median_squared_m2": 0.016100149601697922,
+      "model_mean_squared_relative": 0.07791561796586445,
+      "intensity_rmse": 0.0854239284697871,
+      "absolute_median_m": 0.12688732147216797,
+      "shared_absolute_median_m": 0.12561249732971191,
+      "scene": "011",
+      "scan": 3,
+      "frame": 7,
+      "real_points": 95710,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.18623336721305989,
+          "realized_median_m": 0.12486553192138672,
+          "realized_drop": 0.014502141886950204
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.18623336721305989,
+          "realized_median_m": 0.12609362602233887,
+          "realized_drop": 0.014355866680597629
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.18623336721305989,
+          "realized_median_m": 0.12571334838867188,
+          "realized_drop": 0.014031971580817038
+        }
+      ]
+    },
+    {
+      "valid_rays": 114430,
+      "gt_returns": 95656,
+      "shared_returns": 94259,
+      "missed_returns": 1397,
+      "false_returns": 2547,
+      "drop_given_return": 0.014604415823367065,
+      "ray_accuracy": 0.9655335139386525,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.01358133926987648,
+      "model_mean_squared_relative": 0.05507707052545549,
+      "intensity_rmse": 0.06402090544671,
+      "absolute_median_m": 0.11654067039489746,
+      "shared_absolute_median_m": 0.1150674819946289,
+      "scene": "011",
+      "scan": 4,
+      "frame": 9,
+      "real_points": 95656,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.17059930408309024,
+          "realized_median_m": 0.11464834213256836,
+          "realized_drop": 0.014395333277578026
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.17059930408309024,
+          "realized_median_m": 0.11464238166809082,
+          "realized_drop": 0.014186250731788919
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.17059930408309024,
+          "realized_median_m": 0.11537551879882812,
+          "realized_drop": 0.014614869950656528
+        }
+      ]
+    },
+    {
+      "valid_rays": 114282,
+      "gt_returns": 95581,
+      "shared_returns": 94157,
+      "missed_returns": 1424,
+      "false_returns": 2443,
+      "drop_given_return": 0.014898358460363461,
+      "ray_accuracy": 0.9661626502861344,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.012762947008013725,
+      "model_mean_squared_relative": 0.05242377625062361,
+      "intensity_rmse": 0.060137846248306516,
+      "absolute_median_m": 0.11297321319580078,
+      "shared_absolute_median_m": 0.11166191101074219,
+      "scene": "011",
+      "scan": 5,
+      "frame": 11,
+      "real_points": 95581,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.16555019698710147,
+          "realized_median_m": 0.11238384246826172,
+          "realized_drop": 0.014605413209738294
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.16555019698710147,
+          "realized_median_m": 0.11265754699707031,
+          "realized_drop": 0.015452861970475351
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.16555019698710147,
+          "realized_median_m": 0.11100006103515625,
+          "realized_drop": 0.01485650913884562
+        }
+      ]
+    },
+    {
+      "valid_rays": 114465,
+      "gt_returns": 95200,
+      "shared_returns": 93855,
+      "missed_returns": 1345,
+      "false_returns": 2660,
+      "drop_given_return": 0.014128151260504202,
+      "ray_accuracy": 0.965011138776045,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.013476625084877014,
+      "model_mean_squared_relative": 0.05051190868483794,
+      "intensity_rmse": 0.06033677529478824,
+      "absolute_median_m": 0.1160893440246582,
+      "shared_absolute_median_m": 0.11452484130859375,
+      "scene": "011",
+      "scan": 6,
+      "frame": 13,
+      "real_points": 95200,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1697947837981231,
+          "realized_median_m": 0.11502909660339355,
+          "realized_drop": 0.013728991596638651
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1697947837981231,
+          "realized_median_m": 0.11487102508544922,
+          "realized_drop": 0.014065126050420207
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1697947837981231,
+          "realized_median_m": 0.114227294921875,
+          "realized_drop": 0.013928571428571401
+        }
+      ]
+    },
+    {
+      "valid_rays": 114222,
+      "gt_returns": 95082,
+      "shared_returns": 93762,
+      "missed_returns": 1320,
+      "false_returns": 2302,
+      "drop_given_return": 0.01388275383353316,
+      "ray_accuracy": 0.9682898215755283,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.01263463031500578,
+      "model_mean_squared_relative": 0.0446044421948769,
+      "intensity_rmse": 0.06449179988494512,
+      "absolute_median_m": 0.11240911483764648,
+      "shared_absolute_median_m": 0.11095476150512695,
+      "scene": "011",
+      "scan": 7,
+      "frame": 15,
+      "real_points": 95082,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1645017755612612,
+          "realized_median_m": 0.1101226806640625,
+          "realized_drop": 0.013672409078479664
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1645017755612612,
+          "realized_median_m": 0.11108064651489258,
+          "realized_drop": 0.013830167644769742
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1645017755612612,
+          "realized_median_m": 0.11101579666137695,
+          "realized_drop": 0.01400896068656532
+        }
+      ]
+    },
+    {
+      "valid_rays": 114291,
+      "gt_returns": 94890,
+      "shared_returns": 93624,
+      "missed_returns": 1266,
+      "false_returns": 2375,
+      "drop_given_return": 0.013341764147960797,
+      "ray_accuracy": 0.9681427233990428,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.012570821680128574,
+      "model_mean_squared_relative": 0.05550239613274452,
+      "intensity_rmse": 0.05870450048269714,
+      "absolute_median_m": 0.1121206283569336,
+      "shared_absolute_median_m": 0.11057090759277344,
+      "scene": "011",
+      "scan": 8,
+      "frame": 17,
+      "real_points": 94890,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1639326728992238,
+          "realized_median_m": 0.11061286926269531,
+          "realized_drop": 0.013320687111392115
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1639326728992238,
+          "realized_median_m": 0.11096000671386719,
+          "realized_drop": 0.012698914532616734
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1639326728992238,
+          "realized_median_m": 0.11088848114013672,
+          "realized_drop": 0.013489303403941388
+        }
+      ]
+    },
+    {
+      "valid_rays": 114450,
+      "gt_returns": 94719,
+      "shared_returns": 93425,
+      "missed_returns": 1294,
+      "false_returns": 2613,
+      "drop_given_return": 0.013661461797527424,
+      "ray_accuracy": 0.9658628221930974,
+      "threshold_ties": 6,
+      "model_median_squared_m2": 0.013274125754833221,
+      "model_mean_squared_relative": 0.062398992062891435,
+      "intensity_rmse": 0.05685361112480856,
+      "absolute_median_m": 0.11521339416503906,
+      "shared_absolute_median_m": 0.11363983154296875,
+      "scene": "011",
+      "scan": 9,
+      "frame": 19,
+      "real_points": 94719,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.16848266635620834,
+          "realized_median_m": 0.11330795288085938,
+          "realized_drop": 0.01339752320020271
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.16848266635620834,
+          "realized_median_m": 0.1130514144897461,
+          "realized_drop": 0.013693134429206388
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.16848266635620834,
+          "realized_median_m": 0.11363887786865234,
+          "realized_drop": 0.012753513022730423
+        }
+      ]
+    },
+    {
+      "valid_rays": 114110,
+      "gt_returns": 97795,
+      "shared_returns": 96504,
+      "missed_returns": 1291,
+      "false_returns": 2237,
+      "drop_given_return": 0.013201083899994887,
+      "ray_accuracy": 0.9690824642888441,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.011200635693967342,
+      "model_mean_squared_relative": 0.06335634866625181,
+      "intensity_rmse": 0.05714705182142127,
+      "absolute_median_m": 0.10583305358886719,
+      "shared_absolute_median_m": 0.10437393188476562,
+      "scene": "016",
+      "scan": 0,
+      "frame": 1,
+      "real_points": 97795,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1547450229665061,
+          "realized_median_m": 0.10447311401367188,
+          "realized_drop": 0.013599877294340201
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1547450229665061,
+          "realized_median_m": 0.1047048568725586,
+          "realized_drop": 0.013303338616493687
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1547450229665061,
+          "realized_median_m": 0.1050872802734375,
+          "realized_drop": 0.013006799938647173
+        }
+      ]
+    },
+    {
+      "valid_rays": 114125,
+      "gt_returns": 98014,
+      "shared_returns": 96756,
+      "missed_returns": 1258,
+      "false_returns": 2199,
+      "drop_given_return": 0.012834901136572326,
+      "ray_accuracy": 0.9697086527929901,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.01045839861035347,
+      "model_mean_squared_relative": 0.05374934942477633,
+      "intensity_rmse": 0.05873904006938689,
+      "absolute_median_m": 0.10226726531982422,
+      "shared_absolute_median_m": 0.10106039047241211,
+      "scene": "016",
+      "scan": 1,
+      "frame": 3,
+      "real_points": 98014,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.14983235911744058,
+          "realized_median_m": 0.10126972198486328,
+          "realized_drop": 0.012028893831493415
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.14983235911744058,
+          "realized_median_m": 0.10155105590820312,
+          "realized_drop": 0.013151182484134938
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.14983235911744058,
+          "realized_median_m": 0.10190916061401367,
+          "realized_drop": 0.012620646030159
+        }
+      ]
+    },
+    {
+      "valid_rays": 114361,
+      "gt_returns": 98740,
+      "shared_returns": 97472,
+      "missed_returns": 1268,
+      "false_returns": 2345,
+      "drop_given_return": 0.01284180676524205,
+      "ray_accuracy": 0.9684070618480076,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.010125206783413887,
+      "model_mean_squared_relative": 0.0574493562205482,
+      "intensity_rmse": 0.056757511552395605,
+      "absolute_median_m": 0.10062575340270996,
+      "shared_absolute_median_m": 0.09942150115966797,
+      "scene": "016",
+      "scan": 2,
+      "frame": 5,
+      "real_points": 98740,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.147402538186481,
+          "realized_median_m": 0.09963083267211914,
+          "realized_drop": 0.013368442373911327
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.147402538186481,
+          "realized_median_m": 0.09908866882324219,
+          "realized_drop": 0.013368442373911327
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.147402538186481,
+          "realized_median_m": 0.09942388534545898,
+          "realized_drop": 0.012720275470933795
+        }
+      ]
+    },
+    {
+      "valid_rays": 114201,
+      "gt_returns": 99237,
+      "shared_returns": 97961,
+      "missed_returns": 1276,
+      "false_returns": 2129,
+      "drop_given_return": 0.012858107359150318,
+      "ray_accuracy": 0.9701841490004466,
+      "threshold_ties": 4,
+      "model_median_squared_m2": 0.009798918850719929,
+      "model_mean_squared_relative": 0.08212202025243638,
+      "intensity_rmse": 0.054481594323553824,
+      "absolute_median_m": 0.09898948669433594,
+      "shared_absolute_median_m": 0.09770965576171875,
+      "scene": "016",
+      "scan": 3,
+      "frame": 7,
+      "real_points": 99237,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1448645524017429,
+          "realized_median_m": 0.09823989868164062,
+          "realized_drop": 0.012999183772181788
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1448645524017429,
+          "realized_median_m": 0.09781455993652344,
+          "realized_drop": 0.012616262079667817
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1448645524017429,
+          "realized_median_m": 0.09798240661621094,
+          "realized_drop": 0.012979029998891556
+        }
+      ]
+    },
+    {
+      "valid_rays": 113998,
+      "gt_returns": 98237,
+      "shared_returns": 97057,
+      "missed_returns": 1180,
+      "false_returns": 2084,
+      "drop_given_return": 0.01201176746032554,
+      "ray_accuracy": 0.9713679187354164,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.008689923211932182,
+      "model_mean_squared_relative": 0.06232495967785662,
+      "intensity_rmse": 0.056682373737761825,
+      "absolute_median_m": 0.09321975708007812,
+      "shared_absolute_median_m": 0.09191131591796875,
+      "scene": "016",
+      "scan": 4,
+      "frame": 9,
+      "real_points": 98237,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1362679208857497,
+          "realized_median_m": 0.09162521362304688,
+          "realized_drop": 0.011716563005792158
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1362679208857497,
+          "realized_median_m": 0.09215164184570312,
+          "realized_drop": 0.012978816535521243
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1362679208857497,
+          "realized_median_m": 0.09162425994873047,
+          "realized_drop": 0.012245895131162365
+        }
+      ]
+    },
+    {
+      "valid_rays": 114135,
+      "gt_returns": 97916,
+      "shared_returns": 96580,
+      "missed_returns": 1336,
+      "false_returns": 2325,
+      "drop_given_return": 0.013644348216838922,
+      "ray_accuracy": 0.9679239497086783,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.010157475247979164,
+      "model_mean_squared_relative": 0.06046785957990402,
+      "intensity_rmse": 0.061007657200011056,
+      "absolute_median_m": 0.10078620910644531,
+      "shared_absolute_median_m": 0.09927940368652344,
+      "scene": "016",
+      "scan": 5,
+      "frame": 11,
+      "real_points": 97916,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1471918641575529,
+          "realized_median_m": 0.09909439086914062,
+          "realized_drop": 0.013092855100290013
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1471918641575529,
+          "realized_median_m": 0.09862327575683594,
+          "realized_drop": 0.013807753584705207
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1471918641575529,
+          "realized_median_m": 0.099761962890625,
+          "realized_drop": 0.013358388823072831
+        }
+      ]
+    },
+    {
+      "valid_rays": 114065,
+      "gt_returns": 97865,
+      "shared_returns": 96555,
+      "missed_returns": 1310,
+      "false_returns": 2122,
+      "drop_given_return": 0.013385786542686354,
+      "ray_accuracy": 0.9699118923420856,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.008237939327955246,
+      "model_mean_squared_relative": 0.049207885428747905,
+      "intensity_rmse": 0.05641297453427572,
+      "absolute_median_m": 0.09076309204101562,
+      "shared_absolute_median_m": 0.08975982666015625,
+      "scene": "016",
+      "scan": 6,
+      "frame": 13,
+      "real_points": 97865,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.13307811813902592,
+          "realized_median_m": 0.08947372436523438,
+          "realized_drop": 0.013958003371992045
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.13307811813902592,
+          "realized_median_m": 0.08966064453125,
+          "realized_drop": 0.013252950493026106
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.13307811813902592,
+          "realized_median_m": 0.09015846252441406,
+          "realized_drop": 0.013559495223011253
+        }
+      ]
+    },
+    {
+      "valid_rays": 114110,
+      "gt_returns": 97196,
+      "shared_returns": 95966,
+      "missed_returns": 1230,
+      "false_returns": 2117,
+      "drop_given_return": 0.012654841763035517,
+      "ray_accuracy": 0.9706686530540707,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.008218561299145222,
+      "model_mean_squared_relative": 0.07134383439507347,
+      "intensity_rmse": 0.05614134692781449,
+      "absolute_median_m": 0.09065890312194824,
+      "shared_absolute_median_m": 0.08953571319580078,
+      "scene": "016",
+      "scan": 7,
+      "frame": 15,
+      "real_points": 97196,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.13274584701957554,
+          "realized_median_m": 0.08910179138183594,
+          "realized_drop": 0.01244907197827072
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.13274584701957554,
+          "realized_median_m": 0.08962440490722656,
+          "realized_drop": 0.012788592123132658
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.13274584701957554,
+          "realized_median_m": 0.0898895263671875,
+          "realized_drop": 0.013292728095806394
+        }
+      ]
+    },
+    {
+      "valid_rays": 114244,
+      "gt_returns": 96739,
+      "shared_returns": 95570,
+      "missed_returns": 1169,
+      "false_returns": 2096,
+      "drop_given_return": 0.0120840612369365,
+      "ray_accuracy": 0.9714208185987886,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.008285094052553177,
+      "model_mean_squared_relative": 0.06132074580956006,
+      "intensity_rmse": 0.0544906738963583,
+      "absolute_median_m": 0.09102249145507812,
+      "shared_absolute_median_m": 0.0899348258972168,
+      "scene": "016",
+      "scan": 8,
+      "frame": 17,
+      "real_points": 96739,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.13333757239612867,
+          "realized_median_m": 0.0904388427734375,
+          "realized_drop": 0.01177394845925639
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.13333757239612867,
+          "realized_median_m": 0.09004402160644531,
+          "realized_drop": 0.012187432162829914
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.13333757239612867,
+          "realized_median_m": 0.09028911590576172,
+          "realized_drop": 0.011949679033275151
+        }
+      ]
+    },
+    {
+      "valid_rays": 114159,
+      "gt_returns": 96727,
+      "shared_returns": 95643,
+      "missed_returns": 1084,
+      "false_returns": 2153,
+      "drop_given_return": 0.011206798515409348,
+      "ray_accuracy": 0.9716448111844007,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.00837701465934515,
+      "model_mean_squared_relative": 0.05567452380699705,
+      "intensity_rmse": 0.05192832824252166,
+      "absolute_median_m": 0.09152603149414062,
+      "shared_absolute_median_m": 0.09059906005859375,
+      "scene": "016",
+      "scan": 9,
+      "frame": 19,
+      "real_points": 96727,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.13432236743739337,
+          "realized_median_m": 0.09047317504882812,
+          "realized_drop": 0.011413566015693655
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.13432236743739337,
+          "realized_median_m": 0.09033203125,
+          "realized_drop": 0.011889131266347608
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.13432236743739337,
+          "realized_median_m": 0.09069442749023438,
+          "realized_drop": 0.011361874140622619
+        }
+      ]
+    },
+    {
+      "valid_rays": 114627,
+      "gt_returns": 110882,
+      "shared_returns": 110069,
+      "missed_returns": 813,
+      "false_returns": 1802,
+      "drop_given_return": 0.00733211882902545,
+      "ray_accuracy": 0.9771868756924634,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.005664666183292866,
+      "model_mean_squared_relative": 0.06514721429210947,
+      "intensity_rmse": 0.05999408091043563,
+      "absolute_median_m": 0.07526612281799316,
+      "shared_absolute_median_m": 0.07488822937011719,
+      "scene": "028",
+      "scan": 0,
+      "frame": 1,
+      "real_points": 110882,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.11102945500409211,
+          "realized_median_m": 0.07500553131103516,
+          "realized_drop": 0.007404267599790737
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.11102945500409211,
+          "realized_median_m": 0.07524657249450684,
+          "realized_drop": 0.006998430764235897
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.11102945500409211,
+          "realized_median_m": 0.07552337646484375,
+          "realized_drop": 0.006980393571544563
+        }
+      ]
+    },
+    {
+      "valid_rays": 114442,
+      "gt_returns": 111102,
+      "shared_returns": 110512,
+      "missed_returns": 590,
+      "false_returns": 1530,
+      "drop_given_return": 0.005310435455707368,
+      "ray_accuracy": 0.9814753324828297,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.004438969772309065,
+      "model_mean_squared_relative": 0.024155308590554484,
+      "intensity_rmse": 0.0585808755092578,
+      "absolute_median_m": 0.06662607192993164,
+      "shared_absolute_median_m": 0.06634712219238281,
+      "scene": "028",
+      "scan": 1,
+      "frame": 3,
+      "real_points": 111102,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.09836639055388902,
+          "realized_median_m": 0.06622505187988281,
+          "realized_drop": 0.005535453907220433
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.09836639055388902,
+          "realized_median_m": 0.06612634658813477,
+          "realized_drop": 0.005382441360191503
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.09836639055388902,
+          "realized_median_m": 0.06631851196289062,
+          "realized_drop": 0.005139421432557523
+        }
+      ]
+    },
+    {
+      "valid_rays": 114219,
+      "gt_returns": 111176,
+      "shared_returns": 110625,
+      "missed_returns": 551,
+      "false_returns": 1204,
+      "drop_given_return": 0.004956105634309563,
+      "ray_accuracy": 0.9846347805531479,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.0033278774935752153,
+      "model_mean_squared_relative": 0.013561268098054175,
+      "intensity_rmse": 0.055006985186538356,
+      "absolute_median_m": 0.057688236236572266,
+      "shared_absolute_median_m": 0.05739593505859375,
+      "scene": "028",
+      "scan": 2,
+      "frame": 5,
+      "real_points": 111176,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.08509534065107455,
+          "realized_median_m": 0.05723285675048828,
+          "realized_drop": 0.004830179175361549
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.08509534065107455,
+          "realized_median_m": 0.057697296142578125,
+          "realized_drop": 0.005612722170252549
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.08509534065107455,
+          "realized_median_m": 0.05742073059082031,
+          "realized_drop": 0.0051180110815284285
+        }
+      ]
+    },
+    {
+      "valid_rays": 114183,
+      "gt_returns": 111185,
+      "shared_returns": 110714,
+      "missed_returns": 471,
+      "false_returns": 1171,
+      "drop_given_return": 0.004236182938346,
+      "ray_accuracy": 0.9856195755935647,
+      "threshold_ties": 0,
+      "model_median_squared_m2": 0.002640900667756796,
+      "model_mean_squared_relative": 0.019190909170813987,
+      "intensity_rmse": 0.050733790876949486,
+      "absolute_median_m": 0.05138969421386719,
+      "shared_absolute_median_m": 0.051183223724365234,
+      "scene": "028",
+      "scan": 3,
+      "frame": 7,
+      "real_points": 111185,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.07588436104401246,
+          "realized_median_m": 0.05142974853515625,
+          "realized_drop": 0.00442505733687093
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.07588436104401246,
+          "realized_median_m": 0.05110931396484375,
+          "realized_drop": 0.004299141071187673
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.07588436104401246,
+          "realized_median_m": 0.05128288269042969,
+          "realized_drop": 0.004326123128119752
+        }
+      ]
+    },
+    {
+      "valid_rays": 114181,
+      "gt_returns": 111181,
+      "shared_returns": 110722,
+      "missed_returns": 459,
+      "false_returns": 1141,
+      "drop_given_return": 0.004128403234365584,
+      "ray_accuracy": 0.9859871607360244,
+      "threshold_ties": 0,
+      "model_median_squared_m2": 0.002441335003823042,
+      "model_mean_squared_relative": 0.015260875048997202,
+      "intensity_rmse": 0.05863754966764267,
+      "absolute_median_m": 0.04940986633300781,
+      "shared_absolute_median_m": 0.04919862747192383,
+      "scene": "028",
+      "scan": 4,
+      "frame": 9,
+      "real_points": 111181,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.07294199423730492,
+          "realized_median_m": 0.04938793182373047,
+          "realized_drop": 0.004362256140887366
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.07294199423730492,
+          "realized_median_m": 0.04909229278564453,
+          "realized_drop": 0.00386756730016824
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.07294199423730492,
+          "realized_median_m": 0.049139976501464844,
+          "realized_drop": 0.00420935231739239
+        }
+      ]
+    },
+    {
+      "valid_rays": 114058,
+      "gt_returns": 111308,
+      "shared_returns": 110783,
+      "missed_returns": 525,
+      "false_returns": 987,
+      "drop_given_return": 0.0047166421101807595,
+      "ray_accuracy": 0.9867435865962931,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.002230921061709523,
+      "model_mean_squared_relative": 0.026728057968365183,
+      "intensity_rmse": 0.05376081400615569,
+      "absolute_median_m": 0.04723310470581055,
+      "shared_absolute_median_m": 0.04693317413330078,
+      "scene": "028",
+      "scan": 5,
+      "frame": 11,
+      "real_points": 111308,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.06958322809154147,
+          "realized_median_m": 0.046887874603271484,
+          "realized_drop": 0.00465375354871167
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.06958322809154147,
+          "realized_median_m": 0.04708242416381836,
+          "realized_drop": 0.004420167463255131
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.06958322809154147,
+          "realized_median_m": 0.046588897705078125,
+          "realized_drop": 0.004608833147662361
+        }
+      ]
+    },
+    {
+      "valid_rays": 114172,
+      "gt_returns": 111203,
+      "shared_returns": 110743,
+      "missed_returns": 460,
+      "false_returns": 1103,
+      "drop_given_return": 0.004136579049126373,
+      "ray_accuracy": 0.9863101285779351,
+      "threshold_ties": 0,
+      "model_median_squared_m2": 0.0021051785442978144,
+      "model_mean_squared_relative": 0.019167218508849698,
+      "intensity_rmse": 0.0522614507067049,
+      "absolute_median_m": 0.045882225036621094,
+      "shared_absolute_median_m": 0.0456695556640625,
+      "scene": "028",
+      "scan": 6,
+      "frame": 13,
+      "real_points": 111203,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.06770978454570414,
+          "realized_median_m": 0.04571533203125,
+          "realized_drop": 0.004199526991178315
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.06770978454570414,
+          "realized_median_m": 0.04556083679199219,
+          "realized_drop": 0.00437038569103354
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.06770978454570414,
+          "realized_median_m": 0.04587745666503906,
+          "realized_drop": 0.004001690601872276
+        }
+      ]
+    },
+    {
+      "valid_rays": 114227,
+      "gt_returns": 111117,
+      "shared_returns": 110497,
+      "missed_returns": 620,
+      "false_returns": 1156,
+      "drop_given_return": 0.005579704275673389,
+      "ray_accuracy": 0.9844520122212786,
+      "threshold_ties": 0,
+      "model_median_squared_m2": 0.0021019417326897383,
+      "model_mean_squared_relative": 0.0295066379414886,
+      "intensity_rmse": 0.052267315942129904,
+      "absolute_median_m": 0.04584693908691406,
+      "shared_absolute_median_m": 0.04564476013183594,
+      "scene": "028",
+      "scan": 7,
+      "frame": 15,
+      "real_points": 111117,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.06767302263461601,
+          "realized_median_m": 0.0454859733581543,
+          "realized_drop": 0.0057596947361789885
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.06767302263461601,
+          "realized_median_m": 0.04543304443359375,
+          "realized_drop": 0.005777693782229587
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.06767302263461601,
+          "realized_median_m": 0.0454106330871582,
+          "realized_drop": 0.00549870856844592
+        }
+      ]
+    },
+    {
+      "valid_rays": 114085,
+      "gt_returns": 111050,
+      "shared_returns": 110476,
+      "missed_returns": 574,
+      "false_returns": 1127,
+      "drop_given_return": 0.005168842863574967,
+      "ray_accuracy": 0.9850900644256475,
+      "threshold_ties": 0,
+      "model_median_squared_m2": 0.0020244920160621405,
+      "model_mean_squared_relative": 0.01770930206962946,
+      "intensity_rmse": 0.05411166394033017,
+      "absolute_median_m": 0.04499530792236328,
+      "shared_absolute_median_m": 0.0448460578918457,
+      "scene": "028",
+      "scan": 8,
+      "frame": 17,
+      "real_points": 111050,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.0664888649216811,
+          "realized_median_m": 0.04499959945678711,
+          "realized_drop": 0.004871679423683051
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.0664888649216811,
+          "realized_median_m": 0.044522762298583984,
+          "realized_drop": 0.004988743809094975
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.0664888649216811,
+          "realized_median_m": 0.04491281509399414,
+          "realized_drop": 0.005574065736154932
+        }
+      ]
+    },
+    {
+      "valid_rays": 114188,
+      "gt_returns": 111068,
+      "shared_returns": 110553,
+      "missed_returns": 515,
+      "false_returns": 1223,
+      "drop_given_return": 0.004636799078042281,
+      "ray_accuracy": 0.9847794864609241,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.0019826586358249187,
+      "model_mean_squared_relative": 0.02985473430418822,
+      "intensity_rmse": 0.052926265691329064,
+      "absolute_median_m": 0.044528961181640625,
+      "shared_absolute_median_m": 0.04437828063964844,
+      "scene": "028",
+      "scan": 9,
+      "frame": 19,
+      "real_points": 111068,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.06579533732980698,
+          "realized_median_m": 0.0442657470703125,
+          "realized_drop": 0.004735837504951879
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.06579533732980698,
+          "realized_median_m": 0.04445314407348633,
+          "realized_drop": 0.004591781611265167
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.06579533732980698,
+          "realized_median_m": 0.04440498352050781,
+          "realized_drop": 0.004933914358771219
+        }
+      ]
+    },
+    {
+      "valid_rays": 113946,
+      "gt_returns": 105218,
+      "shared_returns": 104049,
+      "missed_returns": 1169,
+      "false_returns": 1952,
+      "drop_given_return": 0.01111026630424452,
+      "ray_accuracy": 0.9726098327277833,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.013647213578224182,
+      "model_mean_squared_relative": 0.019918967695854863,
+      "intensity_rmse": 0.06476008617209321,
+      "absolute_median_m": 0.1168222427368164,
+      "shared_absolute_median_m": 0.11498260498046875,
+      "scene": "053",
+      "scan": 0,
+      "frame": 1,
+      "real_points": 105218,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.17047346523359624,
+          "realized_median_m": 0.11455345153808594,
+          "realized_drop": 0.010882168450265128
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.17047346523359624,
+          "realized_median_m": 0.11487054824829102,
+          "realized_drop": 0.011518941625957568
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.17047346523359624,
+          "realized_median_m": 0.11510610580444336,
+          "realized_drop": 0.011062745917998829
+        }
+      ]
+    },
+    {
+      "valid_rays": 113948,
+      "gt_returns": 105266,
+      "shared_returns": 104185,
+      "missed_returns": 1081,
+      "false_returns": 1934,
+      "drop_given_return": 0.010269222730986263,
+      "ray_accuracy": 0.9735405623617791,
+      "threshold_ties": 0,
+      "model_median_squared_m2": 0.012919647619128227,
+      "model_mean_squared_relative": 0.01914240854093915,
+      "intensity_rmse": 0.06071172084300092,
+      "absolute_median_m": 0.11366558074951172,
+      "shared_absolute_median_m": 0.11212921142578125,
+      "scene": "053",
+      "scan": 1,
+      "frame": 3,
+      "real_points": 105266,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.16624301761914698,
+          "realized_median_m": 0.11139822006225586,
+          "realized_drop": 0.010212224269944725
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.16624301761914698,
+          "realized_median_m": 0.11159133911132812,
+          "realized_drop": 0.010658712214770216
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.16624301761914698,
+          "realized_median_m": 0.11241555213928223,
+          "realized_drop": 0.010240723500465454
+        }
+      ]
+    },
+    {
+      "valid_rays": 113878,
+      "gt_returns": 105320,
+      "shared_returns": 104337,
+      "missed_returns": 983,
+      "false_returns": 1857,
+      "drop_given_return": 0.009333459931636916,
+      "ray_accuracy": 0.9750610302253289,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.011858290992677212,
+      "model_mean_squared_relative": 0.017253240730309233,
+      "intensity_rmse": 0.06054442030750106,
+      "absolute_median_m": 0.10889887809753418,
+      "shared_absolute_median_m": 0.10775375366210938,
+      "scene": "053",
+      "scan": 2,
+      "frame": 5,
+      "real_points": 105320,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1597559542317495,
+          "realized_median_m": 0.1075582504272461,
+          "realized_drop": 0.009257500949487296
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1597559542317495,
+          "realized_median_m": 0.10792160034179688,
+          "realized_drop": 0.009561336878085802
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1597559542317495,
+          "realized_median_m": 0.10721206665039062,
+          "realized_drop": 0.009039118875807106
+        }
+      ]
+    },
+    {
+      "valid_rays": 113863,
+      "gt_returns": 105686,
+      "shared_returns": 104654,
+      "missed_returns": 1032,
+      "false_returns": 1840,
+      "drop_given_return": 0.009764774899229793,
+      "ray_accuracy": 0.9747767053388722,
+      "threshold_ties": 0,
+      "model_median_squared_m2": 0.012145495973527431,
+      "model_mean_squared_relative": 0.022112870884644368,
+      "intensity_rmse": 0.06404441566974138,
+      "absolute_median_m": 0.11020660400390625,
+      "shared_absolute_median_m": 0.10886383056640625,
+      "scene": "053",
+      "scan": 3,
+      "frame": 7,
+      "real_points": 105686,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.16140175671277188,
+          "realized_median_m": 0.10906028747558594,
+          "realized_drop": 0.00924436538425144
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.16140175671277188,
+          "realized_median_m": 0.10858154296875,
+          "realized_drop": 0.009632307022689801
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.16140175671277188,
+          "realized_median_m": 0.10909700393676758,
+          "realized_drop": 0.010171640520031056
+        }
+      ]
+    },
+    {
+      "valid_rays": 113935,
+      "gt_returns": 105735,
+      "shared_returns": 104527,
+      "missed_returns": 1208,
+      "false_returns": 1942,
+      "drop_given_return": 0.011424788386059488,
+      "ray_accuracy": 0.9723526572168342,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.011567956767976284,
+      "model_mean_squared_relative": 0.040175008785529695,
+      "intensity_rmse": 0.06667752696091729,
+      "absolute_median_m": 0.10755443572998047,
+      "shared_absolute_median_m": 0.10611343383789062,
+      "scene": "053",
+      "scan": 4,
+      "frame": 9,
+      "real_points": 105735,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.15732401242130406,
+          "realized_median_m": 0.10609054565429688,
+          "realized_drop": 0.011235636260462423
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.15732401242130406,
+          "realized_median_m": 0.10617828369140625,
+          "realized_drop": 0.011604482905376634
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.15732401242130406,
+          "realized_median_m": 0.105621337890625,
+          "realized_drop": 0.01133966992954083
+        }
+      ]
+    },
+    {
+      "valid_rays": 115044,
+      "gt_returns": 106042,
+      "shared_returns": 104905,
+      "missed_returns": 1137,
+      "false_returns": 3157,
+      "drop_given_return": 0.010722166688670527,
+      "ray_accuracy": 0.9626751503772469,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.011195387691259384,
+      "model_mean_squared_relative": 0.05865364959014516,
+      "intensity_rmse": 0.07103176570179082,
+      "absolute_median_m": 0.10580968856811523,
+      "shared_absolute_median_m": 0.10439300537109375,
+      "scene": "053",
+      "scan": 5,
+      "frame": 11,
+      "real_points": 106042,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1547733013596508,
+          "realized_median_m": 0.10404491424560547,
+          "realized_drop": 0.010891910752343414
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1547733013596508,
+          "realized_median_m": 0.10407161712646484,
+          "realized_drop": 0.010825899172026143
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1547733013596508,
+          "realized_median_m": 0.10442924499511719,
+          "realized_drop": 0.01055242262499767
+        }
+      ]
+    },
+    {
+      "valid_rays": 114284,
+      "gt_returns": 106274,
+      "shared_returns": 105077,
+      "missed_returns": 1197,
+      "false_returns": 2518,
+      "drop_given_return": 0.011263338163614807,
+      "ray_accuracy": 0.967493262398936,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.010592635720968246,
+      "model_mean_squared_relative": 0.141335317213376,
+      "intensity_rmse": 0.07155428212514789,
+      "absolute_median_m": 0.1029214859008789,
+      "shared_absolute_median_m": 0.10166358947753906,
+      "scene": "053",
+      "scan": 6,
+      "frame": 13,
+      "real_points": 106274,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1507266633006422,
+          "realized_median_m": 0.1020050048828125,
+          "realized_drop": 0.011395073112896892
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1507266633006422,
+          "realized_median_m": 0.1011037826538086,
+          "realized_drop": 0.010435289910984857
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1507266633006422,
+          "realized_median_m": 0.10189056396484375,
+          "realized_drop": 0.011272747802849259
+        }
+      ]
+    },
+    {
+      "valid_rays": 114051,
+      "gt_returns": 106849,
+      "shared_returns": 105732,
+      "missed_returns": 1117,
+      "false_returns": 2176,
+      "drop_given_return": 0.010454005184887084,
+      "ray_accuracy": 0.971126951977624,
+      "threshold_ties": 6,
+      "model_median_squared_m2": 0.008957951329648495,
+      "model_mean_squared_relative": 0.06605721680893761,
+      "intensity_rmse": 0.06496633006214546,
+      "absolute_median_m": 0.09464645385742188,
+      "shared_absolute_median_m": 0.09365701675415039,
+      "scene": "053",
+      "scan": 7,
+      "frame": 15,
+      "real_points": 106849,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1388561008183197,
+          "realized_median_m": 0.0932159423828125,
+          "realized_drop": 0.010257466143810401
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1388561008183197,
+          "realized_median_m": 0.09360504150390625,
+          "realized_drop": 0.010042209098821697
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1388561008183197,
+          "realized_median_m": 0.09368896484375,
+          "realized_drop": 0.010669262229875853
+        }
+      ]
+    },
+    {
+      "valid_rays": 114102,
+      "gt_returns": 107213,
+      "shared_returns": 106072,
+      "missed_returns": 1141,
+      "false_returns": 2353,
+      "drop_given_return": 0.010642366130972924,
+      "ray_accuracy": 0.9693782755779916,
+      "threshold_ties": 0,
+      "model_median_squared_m2": 0.0075123365968465805,
+      "model_mean_squared_relative": 0.07309412044893715,
+      "intensity_rmse": 0.06791321176211933,
+      "absolute_median_m": 0.08667373657226562,
+      "shared_absolute_median_m": 0.08563804626464844,
+      "scene": "053",
+      "scan": 8,
+      "frame": 17,
+      "real_points": 107213,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.12696715738045314,
+          "realized_median_m": 0.08621978759765625,
+          "realized_drop": 0.010409185453256642
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.12696715738045314,
+          "realized_median_m": 0.085601806640625,
+          "realized_drop": 0.010409185453256642
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.12696715738045314,
+          "realized_median_m": 0.08582878112792969,
+          "realized_drop": 0.010800928991820058
+        }
+      ]
+    },
+    {
+      "valid_rays": 114033,
+      "gt_returns": 107966,
+      "shared_returns": 106964,
+      "missed_returns": 1002,
+      "false_returns": 2042,
+      "drop_given_return": 0.009280699479465757,
+      "ray_accuracy": 0.9733059728324257,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.005998692940920591,
+      "model_mean_squared_relative": 0.04420038110193699,
+      "intensity_rmse": 0.06851807306602985,
+      "absolute_median_m": 0.07745909690856934,
+      "shared_absolute_median_m": 0.07648301124572754,
+      "scene": "053",
+      "scan": 9,
+      "frame": 19,
+      "real_points": 107966,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.11339388215090455,
+          "realized_median_m": 0.07663965225219727,
+          "realized_drop": 0.010077246540577622
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.11339388215090455,
+          "realized_median_m": 0.07703542709350586,
+          "realized_drop": 0.008891688124039065
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.11339388215090455,
+          "realized_median_m": 0.0762481689453125,
+          "realized_drop": 0.00918807772817365
+        }
+      ]
+    },
+    {
+      "valid_rays": 114413,
+      "gt_returns": 96138,
+      "shared_returns": 94421,
+      "missed_returns": 1717,
+      "false_returns": 2919,
+      "drop_given_return": 0.017859743285693484,
+      "ray_accuracy": 0.9594801290063192,
+      "threshold_ties": 5,
+      "model_median_squared_m2": 0.032246485352516174,
+      "model_mean_squared_relative": 0.017797449593195885,
+      "intensity_rmse": 0.06233264436958233,
+      "absolute_median_m": 0.17957305908203125,
+      "shared_absolute_median_m": 0.17680644989013672,
+      "scene": "063",
+      "scan": 0,
+      "frame": 1,
+      "real_points": 96138,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.2621336348532162,
+          "realized_median_m": 0.17624759674072266,
+          "realized_drop": 0.017859743285693508
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.2621336348532162,
+          "realized_median_m": 0.17754554748535156,
+          "realized_drop": 0.01855665813726104
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.2621336348532162,
+          "realized_median_m": 0.1768040657043457,
+          "realized_drop": 0.018223803282780948
+        }
+      ]
+    },
+    {
+      "valid_rays": 114444,
+      "gt_returns": 96742,
+      "shared_returns": 95165,
+      "missed_returns": 1577,
+      "false_returns": 2971,
+      "drop_given_return": 0.01630108949577226,
+      "ray_accuracy": 0.9602600398448149,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.024992333725094795,
+      "model_mean_squared_relative": 0.018454825461494975,
+      "intensity_rmse": 0.06256130348689357,
+      "absolute_median_m": 0.15809106826782227,
+      "shared_absolute_median_m": 0.15579605102539062,
+      "scene": "063",
+      "scan": 1,
+      "frame": 3,
+      "real_points": 96742,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.2309835708846561,
+          "realized_median_m": 0.15645694732666016,
+          "realized_drop": 0.016228732091542408
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.2309835708846561,
+          "realized_median_m": 0.15525484085083008,
+          "realized_drop": 0.016590519112691493
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.2309835708846561,
+          "realized_median_m": 0.15596961975097656,
+          "realized_drop": 0.016259742407640942
+        }
+      ]
+    },
+    {
+      "valid_rays": 114498,
+      "gt_returns": 97628,
+      "shared_returns": 96148,
+      "missed_returns": 1480,
+      "false_returns": 3083,
+      "drop_given_return": 0.015159585364854344,
+      "ray_accuracy": 0.9601477755069957,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.021837079897522926,
+      "model_mean_squared_relative": 0.018045111994305713,
+      "intensity_rmse": 0.06100782256345664,
+      "absolute_median_m": 0.14777469635009766,
+      "shared_absolute_median_m": 0.14525794982910156,
+      "scene": "063",
+      "scan": 2,
+      "frame": 5,
+      "real_points": 97628,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.2153597586722014,
+          "realized_median_m": 0.14505863189697266,
+          "realized_drop": 0.014903511287745363
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.2153597586722014,
+          "realized_median_m": 0.14562702178955078,
+          "realized_drop": 0.015999508337771973
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.2153597586722014,
+          "realized_median_m": 0.1462869644165039,
+          "realized_drop": 0.014944483140082787
+        }
+      ]
+    },
+    {
+      "valid_rays": 114508,
+      "gt_returns": 98685,
+      "shared_returns": 97109,
+      "missed_returns": 1576,
+      "false_returns": 3065,
+      "drop_given_return": 0.01597000557328875,
+      "ray_accuracy": 0.9594700806930521,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.02012886106967926,
+      "model_mean_squared_relative": 0.021380826313531866,
+      "intensity_rmse": 0.06142931814915694,
+      "absolute_median_m": 0.141876220703125,
+      "shared_absolute_median_m": 0.13934707641601562,
+      "scene": "063",
+      "scan": 3,
+      "frame": 7,
+      "real_points": 98685,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.20659628463665441,
+          "realized_median_m": 0.13939666748046875,
+          "realized_drop": 0.015797740284744344
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.20659628463665441,
+          "realized_median_m": 0.1396484375,
+          "realized_drop": 0.01631453615037748
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.20659628463665441,
+          "realized_median_m": 0.13920974731445312,
+          "realized_drop": 0.016800932259208645
+        }
+      ]
+    },
+    {
+      "valid_rays": 114637,
+      "gt_returns": 99085,
+      "shared_returns": 97450,
+      "missed_returns": 1635,
+      "false_returns": 3076,
+      "drop_given_return": 0.016500984003633243,
+      "ray_accuracy": 0.9589050655547511,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.019401663914322853,
+      "model_mean_squared_relative": 0.014081713364542814,
+      "intensity_rmse": 0.06256138597356559,
+      "absolute_median_m": 0.13928985595703125,
+      "shared_absolute_median_m": 0.13657569885253906,
+      "scene": "063",
+      "scan": 4,
+      "frame": 9,
+      "real_points": 99085,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.2024874341127274,
+          "realized_median_m": 0.136932373046875,
+          "realized_drop": 0.0164908916586769
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.2024874341127274,
+          "realized_median_m": 0.13671302795410156,
+          "realized_drop": 0.017005601251450786
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.2024874341127274,
+          "realized_median_m": 0.1371135711669922,
+          "realized_drop": 0.01747994146439924
+        }
+      ]
+    },
+    {
+      "valid_rays": 114640,
+      "gt_returns": 99207,
+      "shared_returns": 97634,
+      "missed_returns": 1573,
+      "false_returns": 3047,
+      "drop_given_return": 0.015855735986371928,
+      "ray_accuracy": 0.9596999302163294,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.017543787136673927,
+      "model_mean_squared_relative": 0.023648405663739984,
+      "intensity_rmse": 0.060666856011923564,
+      "absolute_median_m": 0.13245296478271484,
+      "shared_absolute_median_m": 0.12974023818969727,
+      "scene": "063",
+      "scan": 5,
+      "frame": 11,
+      "real_points": 99207,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1923531649694904,
+          "realized_median_m": 0.12985992431640625,
+          "realized_drop": 0.015271099821585143
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1923531649694904,
+          "realized_median_m": 0.1297321319580078,
+          "realized_drop": 0.01510982087957502
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1923531649694904,
+          "realized_median_m": 0.12887001037597656,
+          "realized_drop": 0.014817502797181636
+        }
+      ]
+    },
+    {
+      "valid_rays": 114580,
+      "gt_returns": 99918,
+      "shared_returns": 98360,
+      "missed_returns": 1558,
+      "false_returns": 2769,
+      "drop_given_return": 0.015592786084589364,
+      "ray_accuracy": 0.9622359923197765,
+      "threshold_ties": 7,
+      "model_median_squared_m2": 0.017559707164764404,
+      "model_mean_squared_relative": 0.01867474373913178,
+      "intensity_rmse": 0.058865347156492935,
+      "absolute_median_m": 0.13251304626464844,
+      "shared_absolute_median_m": 0.12984180450439453,
+      "scene": "063",
+      "scan": 6,
+      "frame": 13,
+      "real_points": 99918,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.19250374741298598,
+          "realized_median_m": 0.1306304931640625,
+          "realized_drop": 0.01491222802698211
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.19250374741298598,
+          "realized_median_m": 0.1298675537109375,
+          "realized_drop": 0.015923056906663513
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.19250374741298598,
+          "realized_median_m": 0.13031673431396484,
+          "realized_drop": 0.015702876358614115
+        }
+      ]
+    },
+    {
+      "valid_rays": 114539,
+      "gt_returns": 99772,
+      "shared_returns": 98020,
+      "missed_returns": 1752,
+      "false_returns": 3132,
+      "drop_given_return": 0.01756003688409574,
+      "ray_accuracy": 0.9573595020036844,
+      "threshold_ties": 4,
+      "model_median_squared_m2": 0.020900310948491096,
+      "model_mean_squared_relative": 0.022569326084185323,
+      "intensity_rmse": 0.06630279069617499,
+      "absolute_median_m": 0.14457321166992188,
+      "shared_absolute_median_m": 0.14168357849121094,
+      "scene": "063",
+      "scan": 7,
+      "frame": 15,
+      "real_points": 99772,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.2100603877968819,
+          "realized_median_m": 0.14170074462890625,
+          "realized_drop": 0.01782063103876841
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.2100603877968819,
+          "realized_median_m": 0.14150333404541016,
+          "realized_drop": 0.017800585334562857
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.2100603877968819,
+          "realized_median_m": 0.14130020141601562,
+          "realized_drop": 0.0176001282925069
+        }
+      ]
+    },
+    {
+      "valid_rays": 114469,
+      "gt_returns": 99425,
+      "shared_returns": 97665,
+      "missed_returns": 1760,
+      "false_returns": 3024,
+      "drop_given_return": 0.017701785265275334,
+      "ray_accuracy": 0.9582070254828818,
+      "threshold_ties": 4,
+      "model_median_squared_m2": 0.02114366926252842,
+      "model_mean_squared_relative": 0.017694320599664703,
+      "intensity_rmse": 0.06397573025960417,
+      "absolute_median_m": 0.14540863037109375,
+      "shared_absolute_median_m": 0.1423802375793457,
+      "scene": "063",
+      "scan": 8,
+      "frame": 17,
+      "real_points": 99425,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.21109325610649263,
+          "realized_median_m": 0.142364501953125,
+          "realized_drop": 0.017007794820216193
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.21109325610649263,
+          "realized_median_m": 0.1421337127685547,
+          "realized_drop": 0.01741010812169974
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.21109325610649263,
+          "realized_median_m": 0.1427459716796875,
+          "realized_drop": 0.017470455116922357
+        }
+      ]
+    },
+    {
+      "valid_rays": 114475,
+      "gt_returns": 99508,
+      "shared_returns": 97866,
+      "missed_returns": 1642,
+      "false_returns": 2918,
+      "drop_given_return": 0.01650118583430478,
+      "ray_accuracy": 0.9601659751037345,
+      "threshold_ties": 4,
+      "model_median_squared_m2": 0.021661555394530296,
+      "model_mean_squared_relative": 0.01701078456868449,
+      "intensity_rmse": 0.06533602677777443,
+      "absolute_median_m": 0.14718151092529297,
+      "shared_absolute_median_m": 0.14467668533325195,
+      "scene": "063",
+      "scan": 9,
+      "frame": 19,
+      "real_points": 99508,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.21449797464111622,
+          "realized_median_m": 0.1429462432861328,
+          "realized_drop": 0.016862965791695106
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.21449797464111622,
+          "realized_median_m": 0.14465951919555664,
+          "realized_drop": 0.016310246412348794
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.21449797464111622,
+          "realized_median_m": 0.14494800567626953,
+          "realized_drop": 0.016491136391043937
+        }
+      ]
+    },
+    {
+      "valid_rays": 114183,
+      "gt_returns": 103480,
+      "shared_returns": 101408,
+      "missed_returns": 2072,
+      "false_returns": 3216,
+      "drop_given_return": 0.020023192887514495,
+      "ray_accuracy": 0.9536883774292145,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.031550195068120956,
+      "model_mean_squared_relative": 0.06585770532057293,
+      "intensity_rmse": 0.05860004625454341,
+      "absolute_median_m": 0.17762494087219238,
+      "shared_absolute_median_m": 0.17473340034484863,
+      "scene": "084",
+      "scan": 0,
+      "frame": 1,
+      "real_points": 103480,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.2590601269983001,
+          "realized_median_m": 0.1744997501373291,
+          "realized_drop": 0.01945303440278312
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.2590601269983001,
+          "realized_median_m": 0.17536163330078125,
+          "realized_drop": 0.02123115577889445
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.2590601269983001,
+          "realized_median_m": 0.17377853393554688,
+          "realized_drop": 0.0203131039814457
+        }
+      ]
+    },
+    {
+      "valid_rays": 113923,
+      "gt_returns": 103279,
+      "shared_returns": 101405,
+      "missed_returns": 1874,
+      "false_returns": 2933,
+      "drop_given_return": 0.018145024641989176,
+      "ray_accuracy": 0.9578048330890163,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.026171958073973656,
+      "model_mean_squared_relative": 0.03277633755906409,
+      "intensity_rmse": 0.058518947435471314,
+      "absolute_median_m": 0.16177749633789062,
+      "shared_absolute_median_m": 0.15903472900390625,
+      "scene": "084",
+      "scan": 1,
+      "frame": 3,
+      "real_points": 103279,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.23578524204062862,
+          "realized_median_m": 0.15966224670410156,
+          "realized_drop": 0.018096612089582575
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.23578524204062862,
+          "realized_median_m": 0.1600360870361328,
+          "realized_drop": 0.01798042196380678
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.23578524204062862,
+          "realized_median_m": 0.15937423706054688,
+          "realized_drop": 0.018358039872578114
+        }
+      ]
+    },
+    {
+      "valid_rays": 114031,
+      "gt_returns": 102672,
+      "shared_returns": 100898,
+      "missed_returns": 1774,
+      "false_returns": 2992,
+      "drop_given_return": 0.017278323203989403,
+      "ray_accuracy": 0.9582043479404724,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.024846304208040237,
+      "model_mean_squared_relative": 0.02985661983822534,
+      "intensity_rmse": 0.055748760134020255,
+      "absolute_median_m": 0.15763139724731445,
+      "shared_absolute_median_m": 0.15549373626708984,
+      "scene": "084",
+      "scan": 2,
+      "frame": 5,
+      "real_points": 102672,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.23053535835331238,
+          "realized_median_m": 0.1554124355316162,
+          "realized_drop": 0.01698613059061871
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.23053535835331238,
+          "realized_median_m": 0.15607595443725586,
+          "realized_drop": 0.017288062957768413
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.23053535835331238,
+          "realized_median_m": 0.15579462051391602,
+          "realized_drop": 0.01670367773102699
+        }
+      ]
+    },
+    {
+      "valid_rays": 114137,
+      "gt_returns": 102066,
+      "shared_returns": 100174,
+      "missed_returns": 1892,
+      "false_returns": 3284,
+      "drop_given_return": 0.018537025062214645,
+      "ray_accuracy": 0.9546509896002173,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.022706925868988037,
+      "model_mean_squared_relative": 0.030669293672668314,
+      "intensity_rmse": 0.0592258974621738,
+      "absolute_median_m": 0.15069198608398438,
+      "shared_absolute_median_m": 0.14801597595214844,
+      "scene": "084",
+      "scan": 3,
+      "frame": 7,
+      "real_points": 102066,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.2194488143209271,
+          "realized_median_m": 0.14849281311035156,
+          "realized_drop": 0.01790018223502443
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.2194488143209271,
+          "realized_median_m": 0.147979736328125,
+          "realized_drop": 0.018115729038073458
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.2194488143209271,
+          "realized_median_m": 0.14836335182189941,
+          "realized_drop": 0.018311680677208897
+        }
+      ]
+    },
+    {
+      "valid_rays": 114002,
+      "gt_returns": 101730,
+      "shared_returns": 99665,
+      "missed_returns": 2065,
+      "false_returns": 3141,
+      "drop_given_return": 0.020298830236901603,
+      "ray_accuracy": 0.9543341344888686,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.022530222311615944,
+      "model_mean_squared_relative": 0.035559684040850185,
+      "intensity_rmse": 0.05969664624414614,
+      "absolute_median_m": 0.15010547637939453,
+      "shared_absolute_median_m": 0.146820068359375,
+      "scene": "084",
+      "scan": 4,
+      "frame": 9,
+      "real_points": 101730,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.2176757590707535,
+          "realized_median_m": 0.14705324172973633,
+          "realized_drop": 0.020534748844981854
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.2176757590707535,
+          "realized_median_m": 0.14666056632995605,
+          "realized_drop": 0.02015138110685144
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.2176757590707535,
+          "realized_median_m": 0.14708375930786133,
+          "realized_drop": 0.020416789540941727
+        }
+      ]
+    },
+    {
+      "valid_rays": 114066,
+      "gt_returns": 101828,
+      "shared_returns": 99723,
+      "missed_returns": 2105,
+      "false_returns": 3243,
+      "drop_given_return": 0.020672113760458813,
+      "ray_accuracy": 0.9531148633247418,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.020413458347320557,
+      "model_mean_squared_relative": 0.059449417464093796,
+      "intensity_rmse": 0.05739781371134849,
+      "absolute_median_m": 0.14287972450256348,
+      "shared_absolute_median_m": 0.1397686004638672,
+      "scene": "084",
+      "scan": 5,
+      "frame": 11,
+      "real_points": 101828,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.20722123712515259,
+          "realized_median_m": 0.1400890350341797,
+          "realized_drop": 0.020731036650037282
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.20722123712515259,
+          "realized_median_m": 0.13986420631408691,
+          "realized_drop": 0.020456063165337657
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.20722123712515259,
+          "realized_median_m": 0.13939666748046875,
+          "realized_drop": 0.020888164355580052
+        }
+      ]
+    },
+    {
+      "valid_rays": 114011,
+      "gt_returns": 101526,
+      "shared_returns": 99357,
+      "missed_returns": 2169,
+      "false_returns": 3267,
+      "drop_given_return": 0.02136398558004846,
+      "ray_accuracy": 0.9523203901377937,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.020469633862376213,
+      "model_mean_squared_relative": 0.071488102155272,
+      "intensity_rmse": 0.056799774975370726,
+      "absolute_median_m": 0.14307308197021484,
+      "shared_absolute_median_m": 0.14008712768554688,
+      "scene": "084",
+      "scan": 6,
+      "frame": 13,
+      "real_points": 101526,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.20769348629066933,
+          "realized_median_m": 0.14012765884399414,
+          "realized_drop": 0.02138368496739751
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.20769348629066933,
+          "realized_median_m": 0.1393108367919922,
+          "realized_drop": 0.020930599058369248
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.20769348629066933,
+          "realized_median_m": 0.1406869888305664,
+          "realized_drop": 0.021708724858656936
+        }
+      ]
+    },
+    {
+      "valid_rays": 114013,
+      "gt_returns": 101338,
+      "shared_returns": 99095,
+      "missed_returns": 2243,
+      "false_returns": 3138,
+      "drop_given_return": 0.02213384909905465,
+      "ray_accuracy": 0.9528036276564953,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.01837031915783882,
+      "model_mean_squared_relative": 0.08818188082228275,
+      "intensity_rmse": 0.05455592877959916,
+      "absolute_median_m": 0.13554048538208008,
+      "shared_absolute_median_m": 0.13263607025146484,
+      "scene": "084",
+      "scan": 7,
+      "frame": 15,
+      "real_points": 101338,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.19664653200868665,
+          "realized_median_m": 0.13323163986206055,
+          "realized_drop": 0.0224397560638655
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.19664653200868665,
+          "realized_median_m": 0.13233232498168945,
+          "realized_drop": 0.02191675383370506
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.19664653200868665,
+          "realized_median_m": 0.1323857307434082,
+          "realized_drop": 0.022370680297617906
+        }
+      ]
+    },
+    {
+      "valid_rays": 114039,
+      "gt_returns": 100851,
+      "shared_returns": 98733,
+      "missed_returns": 2118,
+      "false_returns": 3260,
+      "drop_given_return": 0.021001279114733616,
+      "ray_accuracy": 0.9528406948500074,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.017654363065958023,
+      "model_mean_squared_relative": 0.15679274406215526,
+      "intensity_rmse": 0.05693404010688021,
+      "absolute_median_m": 0.13286972045898438,
+      "shared_absolute_median_m": 0.13019514083862305,
+      "scene": "084",
+      "scan": 8,
+      "frame": 17,
+      "real_points": 100851,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.19302760464599183,
+          "realized_median_m": 0.1299734115600586,
+          "realized_drop": 0.021437566310695932
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.19302760464599183,
+          "realized_median_m": 0.1301116943359375,
+          "realized_drop": 0.021447481928785983
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.19302760464599183,
+          "realized_median_m": 0.13002729415893555,
+          "realized_drop": 0.020624485627311562
+        }
+      ]
+    },
+    {
+      "valid_rays": 114054,
+      "gt_returns": 100656,
+      "shared_returns": 98528,
+      "missed_returns": 2128,
+      "false_returns": 3481,
+      "drop_given_return": 0.02114131298680655,
+      "ray_accuracy": 0.9508215406737159,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.017706099897623062,
+      "model_mean_squared_relative": 0.3122303902643574,
+      "intensity_rmse": 0.057552606175910036,
+      "absolute_median_m": 0.13306427001953125,
+      "shared_absolute_median_m": 0.12990570068359375,
+      "scene": "084",
+      "scan": 9,
+      "frame": 19,
+      "real_points": 100656,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.19259848003002078,
+          "realized_median_m": 0.13059759140014648,
+          "realized_drop": 0.0209028771260531
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.19259848003002078,
+          "realized_median_m": 0.1300048828125,
+          "realized_drop": 0.02107176919408682
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.19259848003002078,
+          "realized_median_m": 0.12971782684326172,
+          "realized_drop": 0.0202670481640439
+        }
+      ]
+    },
+    {
+      "valid_rays": 114776,
+      "gt_returns": 101311,
+      "shared_returns": 99381,
+      "missed_returns": 1930,
+      "false_returns": 3398,
+      "drop_given_return": 0.01905025120668042,
+      "ray_accuracy": 0.953579145465951,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.0196666419506073,
+      "model_mean_squared_relative": 0.019922302765015828,
+      "intensity_rmse": 0.06869294723102863,
+      "absolute_median_m": 0.14023780822753906,
+      "shared_absolute_median_m": 0.13724517822265625,
+      "scene": "106",
+      "scan": 0,
+      "frame": 1,
+      "real_points": 101311,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.2034800057121069,
+          "realized_median_m": 0.13791799545288086,
+          "realized_drop": 0.01956352222364799
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.2034800057121069,
+          "realized_median_m": 0.1374988555908203,
+          "realized_drop": 0.018497497803792284
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.2034800057121069,
+          "realized_median_m": 0.13698577880859375,
+          "realized_drop": 0.018724521522835658
+        }
+      ]
+    },
+    {
+      "valid_rays": 113891,
+      "gt_returns": 101288,
+      "shared_returns": 99668,
+      "missed_returns": 1620,
+      "false_returns": 2572,
+      "drop_given_return": 0.015993997314588105,
+      "ray_accuracy": 0.9631928774003213,
+      "threshold_ties": 5,
+      "model_median_squared_m2": 0.015124578960239887,
+      "model_mean_squared_relative": 0.022583302053838725,
+      "intensity_rmse": 0.0568308568424032,
+      "absolute_median_m": 0.12298393249511719,
+      "shared_absolute_median_m": 0.12074470520019531,
+      "scene": "106",
+      "scan": 1,
+      "frame": 3,
+      "real_points": 101288,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.17901636780261446,
+          "realized_median_m": 0.12102842330932617,
+          "realized_drop": 0.01494747650264594
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.17901636780261446,
+          "realized_median_m": 0.12069892883300781,
+          "realized_drop": 0.015855777584708908
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.17901636780261446,
+          "realized_median_m": 0.12053298950195312,
+          "realized_drop": 0.01601374299028513
+        }
+      ]
+    },
+    {
+      "valid_rays": 113998,
+      "gt_returns": 101683,
+      "shared_returns": 100132,
+      "missed_returns": 1551,
+      "false_returns": 2426,
+      "drop_given_return": 0.015253287176814217,
+      "ray_accuracy": 0.9651134230425095,
+      "threshold_ties": 4,
+      "model_median_squared_m2": 0.014360174536705017,
+      "model_mean_squared_relative": 0.02175398579341071,
+      "intensity_rmse": 0.06037450905728913,
+      "absolute_median_m": 0.11983394622802734,
+      "shared_absolute_median_m": 0.11774110794067383,
+      "scene": "106",
+      "scan": 2,
+      "frame": 5,
+      "real_points": 101683,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.17456322784215056,
+          "realized_median_m": 0.11797142028808594,
+          "realized_drop": 0.015607328658674535
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.17456322784215056,
+          "realized_median_m": 0.11730003356933594,
+          "realized_drop": 0.014879576723739518
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.17456322784215056,
+          "realized_median_m": 0.11746978759765625,
+          "realized_drop": 0.015646666601103476
+        }
+      ]
+    },
+    {
+      "valid_rays": 114034,
+      "gt_returns": 101788,
+      "shared_returns": 100283,
+      "missed_returns": 1505,
+      "false_returns": 2436,
+      "drop_given_return": 0.014785632884033482,
+      "ray_accuracy": 0.9654401318904888,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.0123178381472826,
+      "model_mean_squared_relative": 0.02042806063873648,
+      "intensity_rmse": 0.055119558919428435,
+      "absolute_median_m": 0.11098933219909668,
+      "shared_absolute_median_m": 0.10918617248535156,
+      "scene": "106",
+      "scan": 3,
+      "frame": 7,
+      "real_points": 101788,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.16187966155691755,
+          "realized_median_m": 0.10880661010742188,
+          "realized_drop": 0.014343537548630492
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.16187966155691755,
+          "realized_median_m": 0.10879230499267578,
+          "realized_drop": 0.014746335520886555
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.16187966155691755,
+          "realized_median_m": 0.10860252380371094,
+          "realized_drop": 0.015512634102251788
+        }
+      ]
+    },
+    {
+      "valid_rays": 113983,
+      "gt_returns": 101570,
+      "shared_returns": 99826,
+      "missed_returns": 1744,
+      "false_returns": 2459,
+      "drop_given_return": 0.01717042433789505,
+      "ray_accuracy": 0.9631260802049428,
+      "threshold_ties": 4,
+      "model_median_squared_m2": 0.012248290702700615,
+      "model_mean_squared_relative": 0.04434885220712313,
+      "intensity_rmse": 0.0626356429575702,
+      "absolute_median_m": 0.1106719970703125,
+      "shared_absolute_median_m": 0.10848712921142578,
+      "scene": "106",
+      "scan": 4,
+      "frame": 9,
+      "real_points": 101570,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.16084325844816375,
+          "realized_median_m": 0.10858917236328125,
+          "realized_drop": 0.01671753470512949
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.16084325844816375,
+          "realized_median_m": 0.10879039764404297,
+          "realized_drop": 0.01754455055626658
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.16084325844816375,
+          "realized_median_m": 0.1083517074584961,
+          "realized_drop": 0.017751304519050937
+        }
+      ]
+    },
+    {
+      "valid_rays": 113931,
+      "gt_returns": 101589,
+      "shared_returns": 100121,
+      "missed_returns": 1468,
+      "false_returns": 2337,
+      "drop_given_return": 0.014450383407652404,
+      "ray_accuracy": 0.9666025927973949,
+      "threshold_ties": 0,
+      "model_median_squared_m2": 0.011013691313564777,
+      "model_mean_squared_relative": 0.02703678133484533,
+      "intensity_rmse": 0.055234332332806044,
+      "absolute_median_m": 0.10494613647460938,
+      "shared_absolute_median_m": 0.10347557067871094,
+      "scene": "106",
+      "scan": 5,
+      "frame": 11,
+      "real_points": 101589,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.15341311064939006,
+          "realized_median_m": 0.10402297973632812,
+          "realized_drop": 0.014932719093602609
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.15341311064939006,
+          "realized_median_m": 0.10317039489746094,
+          "realized_drop": 0.014253511699101273
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.15341311064939006,
+          "realized_median_m": 0.10337638854980469,
+          "realized_drop": 0.014204293771963528
+        }
+      ]
+    },
+    {
+      "valid_rays": 113906,
+      "gt_returns": 101842,
+      "shared_returns": 100273,
+      "missed_returns": 1569,
+      "false_returns": 2286,
+      "drop_given_return": 0.015406217474126589,
+      "ray_accuracy": 0.9661563043211069,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.01061974372714758,
+      "model_mean_squared_relative": 0.052605331974874076,
+      "intensity_rmse": 0.061618444195070246,
+      "absolute_median_m": 0.10305213928222656,
+      "shared_absolute_median_m": 0.10141658782958984,
+      "scene": "106",
+      "scan": 6,
+      "frame": 13,
+      "real_points": 101842,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.15036045810941814,
+          "realized_median_m": 0.10116696357727051,
+          "realized_drop": 0.015897174053926655
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.15036045810941814,
+          "realized_median_m": 0.10132122039794922,
+          "realized_drop": 0.015239292236994606
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.15036045810941814,
+          "realized_median_m": 0.10217571258544922,
+          "realized_drop": 0.015357121816146568
+        }
+      ]
+    },
+    {
+      "valid_rays": 114115,
+      "gt_returns": 101896,
+      "shared_returns": 100194,
+      "missed_returns": 1702,
+      "false_returns": 2566,
+      "drop_given_return": 0.01670330533092565,
+      "ray_accuracy": 0.9625991324541033,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.008840636350214481,
+      "model_mean_squared_relative": 0.02744061095225727,
+      "intensity_rmse": 0.05948686009741042,
+      "absolute_median_m": 0.0940256118774414,
+      "shared_absolute_median_m": 0.09241104125976562,
+      "scene": "106",
+      "scan": 7,
+      "frame": 15,
+      "real_points": 101896,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.13700881478614124,
+          "realized_median_m": 0.09248018264770508,
+          "realized_drop": 0.016585538195807437
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.13700881478614124,
+          "realized_median_m": 0.09227561950683594,
+          "realized_drop": 0.016477584988615845
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.13700881478614124,
+          "realized_median_m": 0.09238719940185547,
+          "realized_drop": 0.016713119258852216
+        }
+      ]
+    },
+    {
+      "valid_rays": 114130,
+      "gt_returns": 102003,
+      "shared_returns": 100193,
+      "missed_returns": 1810,
+      "false_returns": 2631,
+      "drop_given_return": 0.017744576139917454,
+      "ray_accuracy": 0.961088232717077,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.008544383570551872,
+      "model_mean_squared_relative": 0.027862149013024456,
+      "intensity_rmse": 0.059980780584961625,
+      "absolute_median_m": 0.09243583679199219,
+      "shared_absolute_median_m": 0.09076309204101562,
+      "scene": "106",
+      "scan": 8,
+      "frame": 17,
+      "real_points": 102003,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1345655616184379,
+          "realized_median_m": 0.0906219482421875,
+          "realized_drop": 0.017813201572502768
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1345655616184379,
+          "realized_median_m": 0.08979034423828125,
+          "realized_drop": 0.017813201572502768
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1345655616184379,
+          "realized_median_m": 0.09079360961914062,
+          "realized_drop": 0.01786221973863511
+        }
+      ]
+    },
+    {
+      "valid_rays": 114240,
+      "gt_returns": 102347,
+      "shared_returns": 100311,
+      "missed_returns": 2036,
+      "false_returns": 2583,
+      "drop_given_return": 0.019893108737920995,
+      "ray_accuracy": 0.9595675770308123,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.00799565203487873,
+      "model_mean_squared_relative": 0.026145383977575085,
+      "intensity_rmse": 0.059140947471882414,
+      "absolute_median_m": 0.08941841125488281,
+      "shared_absolute_median_m": 0.08789443969726562,
+      "scene": "106",
+      "scan": 9,
+      "frame": 19,
+      "real_points": 102347,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.13031249128947286,
+          "realized_median_m": 0.08821296691894531,
+          "realized_drop": 0.020137375790203915
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.13031249128947286,
+          "realized_median_m": 0.08797645568847656,
+          "realized_drop": 0.02056728580222189
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.13031249128947286,
+          "realized_median_m": 0.08798027038574219,
+          "realized_drop": 0.020293706703665038
+        }
+      ]
+    },
+    {
+      "valid_rays": 113852,
+      "gt_returns": 103281,
+      "shared_returns": 101907,
+      "missed_returns": 1374,
+      "false_returns": 2112,
+      "drop_given_return": 0.013303511778545909,
+      "ray_accuracy": 0.9693813020412465,
+      "threshold_ties": 0,
+      "model_median_squared_m2": 0.01778384856879711,
+      "model_mean_squared_relative": 0.016756991804934757,
+      "intensity_rmse": 0.05570772466289072,
+      "absolute_median_m": 0.13335609436035156,
+      "shared_absolute_median_m": 0.13160324096679688,
+      "scene": "123",
+      "scan": 0,
+      "frame": 1,
+      "real_points": 103281,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.19511525701990037,
+          "realized_median_m": 0.13217926025390625,
+          "realized_drop": 0.013526205207153308
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.19511525701990037,
+          "realized_median_m": 0.1311187744140625,
+          "realized_drop": 0.01370048702084603
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.19511525701990037,
+          "realized_median_m": 0.13150787353515625,
+          "realized_drop": 0.013177641579767863
+        }
+      ]
+    },
+    {
+      "valid_rays": 113992,
+      "gt_returns": 103295,
+      "shared_returns": 101862,
+      "missed_returns": 1433,
+      "false_returns": 2318,
+      "drop_given_return": 0.013872888329541604,
+      "ray_accuracy": 0.967094182047863,
+      "threshold_ties": 0,
+      "model_median_squared_m2": 0.01344652846455574,
+      "model_mean_squared_relative": 0.011808150851441315,
+      "intensity_rmse": 0.053156222424860726,
+      "absolute_median_m": 0.11595916748046875,
+      "shared_absolute_median_m": 0.11431503295898438,
+      "scene": "123",
+      "scan": 1,
+      "frame": 3,
+      "real_points": 103295,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.16948372147353125,
+          "realized_median_m": 0.11435127258300781,
+          "realized_drop": 0.013446923858850823
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.16948372147353125,
+          "realized_median_m": 0.11481475830078125,
+          "realized_drop": 0.013834164286751549
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.16948372147353125,
+          "realized_median_m": 0.11445903778076172,
+          "realized_drop": 0.013998741468609355
+        }
+      ]
+    },
+    {
+      "valid_rays": 114097,
+      "gt_returns": 103534,
+      "shared_returns": 102106,
+      "missed_returns": 1428,
+      "false_returns": 2445,
+      "drop_given_return": 0.013792570556532154,
+      "ray_accuracy": 0.9660551986467655,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.012119444087147713,
+      "model_mean_squared_relative": 0.013111734088439733,
+      "intensity_rmse": 0.0566417659174593,
+      "absolute_median_m": 0.11008930206298828,
+      "shared_absolute_median_m": 0.10858845710754395,
+      "scene": "123",
+      "scan": 2,
+      "frame": 5,
+      "real_points": 103534,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.16099348741174505,
+          "realized_median_m": 0.10925006866455078,
+          "realized_drop": 0.013348272065215272
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.16099348741174505,
+          "realized_median_m": 0.1090707778930664,
+          "realized_drop": 0.013802229219386897
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.16099348741174505,
+          "realized_median_m": 0.10814285278320312,
+          "realized_drop": 0.013976085150771755
+        }
+      ]
+    },
+    {
+      "valid_rays": 114088,
+      "gt_returns": 103962,
+      "shared_returns": 102585,
+      "missed_returns": 1377,
+      "false_returns": 2498,
+      "drop_given_return": 0.013245224216540659,
+      "ray_accuracy": 0.9660349905336232,
+      "threshold_ties": 5,
+      "model_median_squared_m2": 0.010989684611558914,
+      "model_mean_squared_relative": 0.013262005151895058,
+      "intensity_rmse": 0.05930364576763725,
+      "absolute_median_m": 0.10483264923095703,
+      "shared_absolute_median_m": 0.10335159301757812,
+      "scene": "123",
+      "scan": 3,
+      "frame": 7,
+      "real_points": 103962,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.15322930109394942,
+          "realized_median_m": 0.1032400131225586,
+          "realized_drop": 0.013466458898443667
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.15322930109394942,
+          "realized_median_m": 0.10329246520996094,
+          "realized_drop": 0.013504934495296328
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.15322930109394942,
+          "realized_median_m": 0.10333442687988281,
+          "realized_drop": 0.013331794309459188
+        }
+      ]
+    },
+    {
+      "valid_rays": 114030,
+      "gt_returns": 103746,
+      "shared_returns": 102312,
+      "missed_returns": 1434,
+      "false_returns": 2387,
+      "drop_given_return": 0.013822219651841999,
+      "ray_accuracy": 0.9664912742260808,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.00961550883948803,
+      "model_mean_squared_relative": 0.007856562309345241,
+      "intensity_rmse": 0.06028975802586094,
+      "absolute_median_m": 0.09805870056152344,
+      "shared_absolute_median_m": 0.0966958999633789,
+      "scene": "123",
+      "scan": 4,
+      "frame": 9,
+      "real_points": 103746,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.14336155580610133,
+          "realized_median_m": 0.09753799438476562,
+          "realized_drop": 0.01403427602028029
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.14336155580610133,
+          "realized_median_m": 0.09685230255126953,
+          "realized_drop": 0.013658357912594177
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.14336155580610133,
+          "realized_median_m": 0.09684371948242188,
+          "realized_drop": 0.013581246505889433
+        }
+      ]
+    },
+    {
+      "valid_rays": 114111,
+      "gt_returns": 104211,
+      "shared_returns": 103111,
+      "missed_returns": 1100,
+      "false_returns": 2128,
+      "drop_given_return": 0.010555507575975665,
+      "ray_accuracy": 0.9717117543444541,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.008475410751998425,
+      "model_mean_squared_relative": 0.009082960960348014,
+      "intensity_rmse": 0.05999063527860605,
+      "absolute_median_m": 0.09206199645996094,
+      "shared_absolute_median_m": 0.0910186767578125,
+      "scene": "123",
+      "scan": 5,
+      "frame": 11,
+      "real_points": 104211,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.13494449208657708,
+          "realized_median_m": 0.09118270874023438,
+          "realized_drop": 0.010382781088368764
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.13494449208657708,
+          "realized_median_m": 0.0906219482421875,
+          "realized_drop": 0.010382781088368764
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.13494449208657708,
+          "realized_median_m": 0.09094047546386719,
+          "realized_drop": 0.010142883188914764
+        }
+      ]
+    },
+    {
+      "valid_rays": 113942,
+      "gt_returns": 104391,
+      "shared_returns": 103240,
+      "missed_returns": 1151,
+      "false_returns": 1884,
+      "drop_given_return": 0.011025854719276565,
+      "ray_accuracy": 0.9733636411507609,
+      "threshold_ties": 0,
+      "model_median_squared_m2": 0.00724723469465971,
+      "model_mean_squared_relative": 0.011324414784498402,
+      "intensity_rmse": 0.05657852629631855,
+      "absolute_median_m": 0.08513069152832031,
+      "shared_absolute_median_m": 0.08418560028076172,
+      "scene": "123",
+      "scan": 6,
+      "frame": 13,
+      "real_points": 104391,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.12481375774248316,
+          "realized_median_m": 0.08405685424804688,
+          "realized_drop": 0.010508568746347868
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.12481375774248316,
+          "realized_median_m": 0.08393096923828125,
+          "realized_drop": 0.011198283376919416
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.12481375774248316,
+          "realized_median_m": 0.08373451232910156,
+          "realized_drop": 0.011207862746788533
+        }
+      ]
+    },
+    {
+      "valid_rays": 113923,
+      "gt_returns": 104437,
+      "shared_returns": 103232,
+      "missed_returns": 1205,
+      "false_returns": 1937,
+      "drop_given_return": 0.011538056435937456,
+      "ray_accuracy": 0.9724199678730371,
+      "threshold_ties": 0,
+      "model_median_squared_m2": 0.006681333761662245,
+      "model_mean_squared_relative": 0.009548376249257778,
+      "intensity_rmse": 0.05616524741261142,
+      "absolute_median_m": 0.08173942565917969,
+      "shared_absolute_median_m": 0.08072471618652344,
+      "scene": "123",
+      "scan": 7,
+      "frame": 15,
+      "real_points": 104437,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.11968264330637472,
+          "realized_median_m": 0.08112716674804688,
+          "realized_drop": 0.011394429177398857
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.11968264330637472,
+          "realized_median_m": 0.08099365234375,
+          "realized_drop": 0.011777435200168496
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.11968264330637472,
+          "realized_median_m": 0.08050727844238281,
+          "realized_drop": 0.011624232791060618
+        }
+      ]
+    },
+    {
+      "valid_rays": 113867,
+      "gt_returns": 104604,
+      "shared_returns": 103467,
+      "missed_returns": 1137,
+      "false_returns": 1725,
+      "drop_given_return": 0.010869565217391304,
+      "ray_accuracy": 0.9748654131574557,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.005625972989946604,
+      "model_mean_squared_relative": 0.009249288848138889,
+      "intensity_rmse": 0.05435002177692318,
+      "absolute_median_m": 0.07500743865966797,
+      "shared_absolute_median_m": 0.07412052154541016,
+      "scene": "123",
+      "scan": 8,
+      "frame": 17,
+      "real_points": 104604,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.10989124968001736,
+          "realized_median_m": 0.07411623001098633,
+          "realized_drop": 0.011519635960383967
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.10989124968001736,
+          "realized_median_m": 0.07410764694213867,
+          "realized_drop": 0.011318878819165601
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.10989124968001736,
+          "realized_median_m": 0.07390308380126953,
+          "realized_drop": 0.011271079499827974
+        }
+      ]
+    },
+    {
+      "valid_rays": 113936,
+      "gt_returns": 104503,
+      "shared_returns": 103366,
+      "missed_returns": 1137,
+      "false_returns": 1902,
+      "drop_given_return": 0.010880070428600137,
+      "ray_accuracy": 0.973327131020924,
+      "threshold_ties": 1,
+      "model_median_squared_m2": 0.005251029506325722,
+      "model_mean_squared_relative": 0.007739725180003332,
+      "intensity_rmse": 0.05559745250716044,
+      "absolute_median_m": 0.0724639892578125,
+      "shared_absolute_median_m": 0.07149767875671387,
+      "scene": "123",
+      "scan": 9,
+      "frame": 19,
+      "real_points": 104503,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.10600261714270483,
+          "realized_median_m": 0.07126808166503906,
+          "realized_drop": 0.010487737194147528
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.10600261714270483,
+          "realized_median_m": 0.07161712646484375,
+          "realized_drop": 0.010612135536778866
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.10600261714270483,
+          "realized_median_m": 0.07131004333496094,
+          "realized_drop": 0.011061883390907412
+        }
+      ]
+    },
+    {
+      "valid_rays": 114104,
+      "gt_returns": 98542,
+      "shared_returns": 97004,
+      "missed_returns": 1538,
+      "false_returns": 2769,
+      "drop_given_return": 0.015607558198534635,
+      "ray_accuracy": 0.9622537334361635,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.01593022234737873,
+      "model_mean_squared_relative": 0.0363207817763616,
+      "intensity_rmse": 0.05475360960263583,
+      "absolute_median_m": 0.1262197494506836,
+      "shared_absolute_median_m": 0.12433099746704102,
+      "scene": "158",
+      "scan": 0,
+      "frame": 1,
+      "real_points": 98542,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1843334126736494,
+          "realized_median_m": 0.12481498718261719,
+          "realized_drop": 0.016368654989750597
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1843334126736494,
+          "realized_median_m": 0.124237060546875,
+          "realized_drop": 0.015993180572750676
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1843334126736494,
+          "realized_median_m": 0.12499237060546875,
+          "realized_drop": 0.0153741551825618
+        }
+      ]
+    },
+    {
+      "valid_rays": 113922,
+      "gt_returns": 98568,
+      "shared_returns": 97085,
+      "missed_returns": 1483,
+      "false_returns": 2561,
+      "drop_given_return": 0.015045450856261668,
+      "ray_accuracy": 0.9645020277031653,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.01627608947455883,
+      "model_mean_squared_relative": 0.04420218131053993,
+      "intensity_rmse": 0.05284535036283403,
+      "absolute_median_m": 0.1275792121887207,
+      "shared_absolute_median_m": 0.12576675415039062,
+      "scene": "158",
+      "scan": 1,
+      "frame": 3,
+      "real_points": 98568,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.18646206871761775,
+          "realized_median_m": 0.12538623809814453,
+          "realized_drop": 0.014994724454183928
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.18646206871761775,
+          "realized_median_m": 0.12520837783813477,
+          "realized_drop": 0.015075886697508367
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.18646206871761775,
+          "realized_median_m": 0.1259293556213379,
+          "realized_drop": 0.01467007548088628
+        }
+      ]
+    },
+    {
+      "valid_rays": 113927,
+      "gt_returns": 98636,
+      "shared_returns": 97147,
+      "missed_returns": 1489,
+      "false_returns": 2679,
+      "drop_given_return": 0.015095908187679955,
+      "ray_accuracy": 0.9634151693628376,
+      "threshold_ties": 5,
+      "model_median_squared_m2": 0.016117095947265625,
+      "model_mean_squared_relative": 0.03968701910544792,
+      "intensity_rmse": 0.05372325624143316,
+      "absolute_median_m": 0.126953125,
+      "shared_absolute_median_m": 0.124786376953125,
+      "scene": "158",
+      "scan": 2,
+      "frame": 5,
+      "real_points": 98636,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.18500855930997945,
+          "realized_median_m": 0.12487983703613281,
+          "realized_drop": 0.01534936534328235
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.18500855930997945,
+          "realized_median_m": 0.1248319149017334,
+          "realized_drop": 0.0142240155724076
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.18500855930997945,
+          "realized_median_m": 0.12426471710205078,
+          "realized_drop": 0.01573462021979799
+        }
+      ]
+    },
+    {
+      "valid_rays": 114160,
+      "gt_returns": 98752,
+      "shared_returns": 97235,
+      "missed_returns": 1517,
+      "false_returns": 2902,
+      "drop_given_return": 0.015361714193130266,
+      "ray_accuracy": 0.961291170287316,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.016196617856621742,
+      "model_mean_squared_relative": 0.0371057759735171,
+      "intensity_rmse": 0.05123804633520388,
+      "absolute_median_m": 0.12727117538452148,
+      "shared_absolute_median_m": 0.12523698806762695,
+      "scene": "158",
+      "scan": 3,
+      "frame": 7,
+      "real_points": 98752,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1856766363480233,
+          "realized_median_m": 0.1253833770751953,
+          "realized_drop": 0.015037670123136726
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1856766363480233,
+          "realized_median_m": 0.12459135055541992,
+          "realized_drop": 0.014987038237200268
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1856766363480233,
+          "realized_median_m": 0.12436676025390625,
+          "realized_drop": 0.015057922877511287
+        }
+      ]
+    },
+    {
+      "valid_rays": 114010,
+      "gt_returns": 99013,
+      "shared_returns": 97633,
+      "missed_returns": 1380,
+      "false_returns": 2534,
+      "drop_given_return": 0.013937563754254492,
+      "ray_accuracy": 0.9656696780984124,
+      "threshold_ties": 5,
+      "model_median_squared_m2": 0.01501593366265297,
+      "model_mean_squared_relative": 0.030433925090099814,
+      "intensity_rmse": 0.049167069451590384,
+      "absolute_median_m": 0.12253952026367188,
+      "shared_absolute_median_m": 0.12088298797607422,
+      "scene": "158",
+      "scan": 4,
+      "frame": 9,
+      "real_points": 99013,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.17922138615291364,
+          "realized_median_m": 0.1212611198425293,
+          "realized_drop": 0.013897165018734947
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.17922138615291364,
+          "realized_median_m": 0.12149238586425781,
+          "realized_drop": 0.013715370708896835
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.17922138615291364,
+          "realized_median_m": 0.12105560302734375,
+          "realized_drop": 0.013866865967095188
+        }
+      ]
+    },
+    {
+      "valid_rays": 114007,
+      "gt_returns": 99141,
+      "shared_returns": 97767,
+      "missed_returns": 1374,
+      "false_returns": 2467,
+      "drop_given_return": 0.013859049232910703,
+      "ray_accuracy": 0.9663090862841756,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.013820668682456017,
+      "model_mean_squared_relative": 0.034443955977091274,
+      "intensity_rmse": 0.04671315366573121,
+      "absolute_median_m": 0.11756134033203125,
+      "shared_absolute_median_m": 0.11595726013183594,
+      "scene": "158",
+      "scan": 5,
+      "frame": 11,
+      "real_points": 99141,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.17191849112329116,
+          "realized_median_m": 0.11625289916992188,
+          "realized_drop": 0.013586709837504207
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.17191849112329116,
+          "realized_median_m": 0.1160736083984375,
+          "realized_drop": 0.013949829031379535
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.17191849112329116,
+          "realized_median_m": 0.11633872985839844,
+          "realized_drop": 0.013334543730646242
+        }
+      ]
+    },
+    {
+      "valid_rays": 113990,
+      "gt_returns": 99345,
+      "shared_returns": 97898,
+      "missed_returns": 1447,
+      "false_returns": 2631,
+      "drop_given_return": 0.014565403392219034,
+      "ray_accuracy": 0.96422493201158,
+      "threshold_ties": 2,
+      "model_median_squared_m2": 0.01398799940943718,
+      "model_mean_squared_relative": 0.029440485723153276,
+      "intensity_rmse": 0.05086993485711321,
+      "absolute_median_m": 0.1182708740234375,
+      "shared_absolute_median_m": 0.11667346954345703,
+      "scene": "158",
+      "scan": 6,
+      "frame": 13,
+      "real_points": 99345,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.17298034478587518,
+          "realized_median_m": 0.11700439453125,
+          "realized_drop": 0.014384216618853474
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.17298034478587518,
+          "realized_median_m": 0.11696052551269531,
+          "realized_drop": 0.01423322764104884
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.17298034478587518,
+          "realized_median_m": 0.11614608764648438,
+          "realized_drop": 0.014454678141828992
+        }
+      ]
+    },
+    {
+      "valid_rays": 113951,
+      "gt_returns": 99279,
+      "shared_returns": 97828,
+      "missed_returns": 1451,
+      "false_returns": 2703,
+      "drop_given_return": 0.014615376867212603,
+      "ray_accuracy": 0.9635457345701223,
+      "threshold_ties": 3,
+      "model_median_squared_m2": 0.012423696927726269,
+      "model_mean_squared_relative": 0.04611889955935009,
+      "intensity_rmse": 0.04949056788017473,
+      "absolute_median_m": 0.11146163940429688,
+      "shared_absolute_median_m": 0.1097097396850586,
+      "scene": "158",
+      "scan": 7,
+      "frame": 15,
+      "real_points": 99279,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.16265590344873995,
+          "realized_median_m": 0.109100341796875,
+          "realized_drop": 0.014685885232526563
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.16265590344873995,
+          "realized_median_m": 0.109588623046875,
+          "realized_drop": 0.01533053314396804
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.16265590344873995,
+          "realized_median_m": 0.10915756225585938,
+          "realized_drop": 0.014645594738061374
+        }
+      ]
+    },
+    {
+      "valid_rays": 113953,
+      "gt_returns": 99206,
+      "shared_returns": 97798,
+      "missed_returns": 1408,
+      "false_returns": 2684,
+      "drop_given_return": 0.014192689958268653,
+      "ray_accuracy": 0.9640904583468624,
+      "threshold_ties": 6,
+      "model_median_squared_m2": 0.012518269009888172,
+      "model_mean_squared_relative": 0.03262163010706683,
+      "intensity_rmse": 0.04821069100736496,
+      "absolute_median_m": 0.11188602447509766,
+      "shared_absolute_median_m": 0.11044740676879883,
+      "scene": "158",
+      "scan": 8,
+      "frame": 17,
+      "real_points": 99206,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.16374957030361179,
+          "realized_median_m": 0.110107421875,
+          "realized_drop": 0.014323730419531056
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.16374957030361179,
+          "realized_median_m": 0.11085128784179688,
+          "realized_drop": 0.014142289780860073
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.16374957030361179,
+          "realized_median_m": 0.11066627502441406,
+          "realized_drop": 0.014031409390561023
+        }
+      ]
+    },
+    {
+      "valid_rays": 113935,
+      "gt_returns": 99177,
+      "shared_returns": 97786,
+      "missed_returns": 1391,
+      "false_returns": 2729,
+      "drop_given_return": 0.014025429282999083,
+      "ray_accuracy": 0.9638390310264625,
+      "threshold_ties": 4,
+      "model_median_squared_m2": 0.01268055196851492,
+      "model_mean_squared_relative": 0.023847631976442803,
+      "intensity_rmse": 0.04998529005696974,
+      "absolute_median_m": 0.11260795593261719,
+      "shared_absolute_median_m": 0.11109685897827148,
+      "scene": "158",
+      "scan": 9,
+      "frame": 19,
+      "real_points": 99177,
+      "controls": [
+        {
+          "seed": 0,
+          "sigma_m": 0.1647124495901893,
+          "realized_median_m": 0.11162948608398438,
+          "realized_drop": 0.01403551226594879
+        },
+        {
+          "seed": 1,
+          "sigma_m": 0.1647124495901893,
+          "realized_median_m": 0.11176681518554688,
+          "realized_drop": 0.013581778033213365
+        },
+        {
+          "seed": 2,
+          "sigma_m": 0.1647124495901893,
+          "realized_median_m": 0.11103248596191406,
+          "realized_drop": 0.013601943999112742
+        }
+      ]
+    }
+  ],
+  "pooled_absolute_median_m": 0.10602188110351562,
+  "pooled_shared_absolute_median_m": 0.10444068908691406
+}

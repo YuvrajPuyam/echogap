@@ -1,0 +1,15 @@
+{
+  "real_hashes_verified": 100,
+  "noisy_hashes_verified": 300,
+  "calibration": {
+    "trials": 300,
+    "point_trials": 30625734,
+    "target_m": 0.111,
+    "median_abs_m": 0.11099998042254144,
+    "min_median_m": 0.1109958011839467,
+    "max_median_m": 0.11100198503928027,
+    "pooled_signed_mean_m": -6.113873181526279e-07,
+    "pooled_signed_std_m": 0.16459904702679004,
+    "max_off_ray_m": 1.0737351982318689e-05
+  }
+}

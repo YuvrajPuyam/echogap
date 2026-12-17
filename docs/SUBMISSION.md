@@ -17,7 +17,9 @@ echogap-queries   ->  queries.json  ->  your simulator  ->  submission dir  ->  
 | `offset_lidar_m` | Sensor translation in that lidar frame: (0,0,0), (0,1,0), (0,2,0), (0,3,0), (0,0,1) |
 | `file` | The file name your sweep must have |
 
-**Training data.** You may train on every PandaSet frame of the scene **except** `eval_frames()` (the 40 odd-numbered frames plus frame 78). Eval frames must not be used for training in any form.
+**Sensor direction.** The default positive y offsets move the sensor backward. Use `echogap-queries --sideways <pandaset_root> queries.json` for the recorded pose and 1, 2 and 3 m on both sides. Positive lidar x is left. Negative lidar x is right.
+
+**Training data.** You may train on every PandaSet frame of the scene **except** `eval_frames()` (odd frames 1 through 77 plus frame 78). Eval frames must not be used for training in any form.
 
 ## 2. What you return
 

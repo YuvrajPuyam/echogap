@@ -1,0 +1,88 @@
+{
+  "source": "Build: EchoGap, 01a0f937-689d-7021-aef4-21aa10bb7655. Original validation log outputs, items 597 (001), 626 (011 through 053), 646 (063 through 158). Only 001 has complete scan rows here.",
+  "definition": "Median across ten scans of the model median squared range error on reference returns. Values are square metres.",
+  "scene_median_squared_m2": {
+    "106": 0.011332043446600437,
+    "123": 0.009207838214933872,
+    "158": 0.014379906468093395,
+    "063": 0.0210869824513793,
+    "084": 0.02160167135298252,
+    "011": 0.014585933182388544,
+    "016": 0.009181090164929628,
+    "028": 0.002418523305095732,
+    "053": 0.011520436964929104,
+    "001": 0.013068321626633406
+  },
+  "scene_001_scans": [
+    {
+      "scan": 0,
+      "median_squared_m2": 0.014195851981639862,
+      "mean_squared_relative": 0.018845919519662857,
+      "intensity_rmse": 0.08373511582612991,
+      "ray_drop_accuracy": 0.9687436819076538
+    },
+    {
+      "scan": 1,
+      "median_squared_m2": 0.012547308579087257,
+      "mean_squared_relative": 0.019041813910007477,
+      "intensity_rmse": 0.08430644869804382,
+      "ray_drop_accuracy": 0.9700180888175964
+    },
+    {
+      "scan": 2,
+      "median_squared_m2": 0.012972165830433369,
+      "mean_squared_relative": 0.012178944423794746,
+      "intensity_rmse": 0.08416929095983505,
+      "ray_drop_accuracy": 0.9689235687255859
+    },
+    {
+      "scan": 3,
+      "median_squared_m2": 0.013164477422833443,
+      "mean_squared_relative": 0.018406955525279045,
+      "intensity_rmse": 0.08193656802177429,
+      "ray_drop_accuracy": 0.9678492546081543
+    },
+    {
+      "scan": 4,
+      "median_squared_m2": 0.011702303774654865,
+      "mean_squared_relative": 0.007895234040915966,
+      "intensity_rmse": 0.08034931123256683,
+      "ray_drop_accuracy": 0.9692103862762451
+    },
+    {
+      "scan": 5,
+      "median_squared_m2": 0.014178131707012653,
+      "mean_squared_relative": 0.015064714476466179,
+      "intensity_rmse": 0.08739563077688217,
+      "ray_drop_accuracy": 0.9665634036064148
+    },
+    {
+      "scan": 6,
+      "median_squared_m2": 0.014331161975860596,
+      "mean_squared_relative": 0.01705806329846382,
+      "intensity_rmse": 0.0858258605003357,
+      "ray_drop_accuracy": 0.9657742381095886
+    },
+    {
+      "scan": 7,
+      "median_squared_m2": 0.012162528000772,
+      "mean_squared_relative": 0.008425814099609852,
+      "intensity_rmse": 0.07741491496562958,
+      "ray_drop_accuracy": 0.9689921140670776
+    },
+    {
+      "scan": 8,
+      "median_squared_m2": 0.014984630979597569,
+      "mean_squared_relative": 0.010612615384161472,
+      "intensity_rmse": 0.08269274234771729,
+      "ray_drop_accuracy": 0.9647204875946045
+    },
+    {
+      "scan": 9,
+      "median_squared_m2": 0.0126191982999444,
+      "mean_squared_relative": 0.010999620892107487,
+      "intensity_rmse": 0.07922235876321793,
+      "ray_drop_accuracy": 0.9543160200119019
+    }
+  ]
+}

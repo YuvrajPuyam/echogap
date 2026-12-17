@@ -2,7 +2,8 @@
 
 Renders the first N eval lidar scans through the fixed sensor API, reports rendered-vs-real
 metrics (same formulas as the model's own eval), and saves BEV plots + point clouds.
-No plotly/kaleido dependency. Usage: python validate_lidar_fix.py <config.yml> <out_dir> [n_scans]
+Absolute and squared errors use rays with a real return, including predicted misses.
+Usage: python validate_fidelity.py <config.yml> <out_dir> [n_scans]
 """
 import json
 import sys
@@ -49,8 +50,10 @@ with torch.no_grad():
             "render_s": round(dt, 3),
             "raster_shape": list(outputs["points"].shape),
             "n_gt_returns": int(gt["depth"].numel()),
-            "median_range_err_m": float(model.median_l2(pred["median_depth"], gt["depth"])),
-            "mean_rel_range_err": float(model.mean_rel_l2(pred["median_depth"], gt["depth"])),
+            "median_absolute_range_error_m": float(np.median(
+                (pred["median_depth"] - gt["depth"]).abs().cpu().numpy())),
+            "median_squared_range_error_m2": float(model.median_l2(pred["median_depth"], gt["depth"])),
+            "mean_squared_relative_range_error": float(model.mean_rel_l2(pred["median_depth"], gt["depth"])),
             "intensity_rmse": float(model.rmse(pred["intensity"], gt["intensity"])),
             "ray_drop_acc": float(
                 (((pred["ray_drop"].sigmoid() > 0.5) == gt["ray_drop"]) * gt["valid"]).sum() / gt["valid"].sum()
@@ -72,7 +75,7 @@ with torch.no_grad():
             ax.set_ylim(-80, 80)
             ax.set_aspect("equal")
             ax.set_title(f"{title}: {pts.shape[0]} pts")
-        fig.suptitle(f"scan {idx} | median range err {row['median_range_err_m']:.3f} m | step {step}")
+        fig.suptitle(f"scan {idx} | median absolute error {row['median_absolute_range_error_m']:.3f} m | step {step}")
         fig.savefig(out_dir / f"scan{idx:03d}_bev.png", dpi=110)
         plt.close(fig)
 
@@ -80,7 +83,8 @@ summary = {
     "checkpoint": str(checkpoint_path),
     "step": step,
     "n_scans": len(rows),
-    "median_range_err_m_median": float(np.median([r["median_range_err_m"] for r in rows])),
+    "median_of_scan_median_absolute_errors_m": float(np.median([r["median_absolute_range_error_m"] for r in rows])),
+    "median_of_scan_median_squared_errors_m2": float(np.median([r["median_squared_range_error_m2"] for r in rows])),
     "intensity_rmse_mean": float(np.mean([r["intensity_rmse"] for r in rows])),
     "ray_drop_acc_mean": float(np.mean([r["ray_drop_acc"] for r in rows])),
     "rows": rows,

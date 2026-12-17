@@ -6,6 +6,16 @@ import numpy as np
 from echogap.submission import sweep_name, validate
 
 
+def test_sideways_queries_keep_the_lidar_frame(monkeypatch):
+    from echogap import submission
+    monkeypatch.setattr(submission, "lidar_to_world", lambda *args: np.eye(4))
+    q = submission.make_queries(".", ["028"], 1, submission.SIDEWAYS)["queries"]
+    assert {tuple(r["offset_lidar_m"]) for r in q} == {(x, 0, 0) for x in range(-3, 4)}
+    assert len({r["file"] for r in q}) == 7
+    assert all(r["lidar_to_world"] == np.eye(4).tolist() for r in q)
+    assert submission.OFFSETS[3] == (0, 3, 0)
+
+
 def _queries():
     return dict(format_version="1", queries=[dict(scene="028", scan=0, frame=1, offset_lidar_m=[0, 0, 0],
                                                  file=sweep_name("028", 0, (0.0, 0.0, 0.0)))])

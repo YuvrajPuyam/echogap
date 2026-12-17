@@ -44,7 +44,7 @@ def base(ax, grid_axis="y"):
 
 
 def title(ax, t, sub=None):
-    ax.set_title(t, loc="left", fontsize=11, color=INK, fontweight="bold", pad=18 if sub else 8)
+    ax.set_title(t, loc="left", fontsize=11, color=INK, fontweight="bold", pad=(18 + 11 * sub.count("\n")) if sub else 8)
     if sub:
         ax.text(0, 1.02, sub, transform=ax.transAxes, fontsize=8.5, color=INK2, va="bottom")
 
@@ -131,8 +131,8 @@ def noise_floor(root, out):
     gap = rows[1][1] - rows[2][1]
     ax.annotate("", xy=(rows[2][1], 1.58), xytext=(rows[1][1], 1.58),
                 arrowprops=dict(arrowstyle="<->", color=INK2, lw=1))
-    ax.text((rows[1][1] + rows[2][1]) / 2, 1.5, f"{gap:.2f} Not Explained By Geometry", ha="center", va="top", fontsize=8.5, color=INK2)
-    title(ax, "Geometry-Only Reference", "Grey: the real sweep with SplatAD's measured range error and point loss. Floor runs use the v0.2 scorer (a lower bound under v0.3).")
+    ax.text((rows[1][1] + rows[2][1]) / 2, 1.5, f"Difference {gap:.2f} (mixed scorers)", ha="center", va="top", fontsize=8.5, color=INK2)
+    title(ax, "Historical noise experiment", "The original settings were not calibrated to measured range error.\nGrey bars use v0.2 scoring and scan intervals. SplatAD uses v0.3 and a scene interval.")
     save(fig, out, "noise_floor.png")
 
 
@@ -141,18 +141,19 @@ def fidelity(root, out):
     fig, ax = plt.subplots(figsize=(6.4, 4.0), dpi=200)
     base(ax, None)
     ax.grid(True, color=GRID, lw=0.8)
-    xs = [s["median_range_err_cm"] for s in rc["per_scene"]]
+    squared = json.load(open(root / "results/corrected/legacy_inputs.json"))["scene_median_squared_m2"]
+    xs = [squared[s["scene"]] for s in rc["per_scene"]]
     ys = [s["f1_true_pose"] for s in rc["per_scene"]]
     ax.scatter(xs, ys, s=46, color=BLUE, edgecolor="white", lw=1.5, zorder=3)
     nudge = {"016": (0.05, 0.012), "123": (0.05, -0.028), "063": (-0.05, 0), "084": (-0.05, 0)}
     for s, x, y in zip(rc["per_scene"], xs, ys):
         dx, dy = nudge.get(s["scene"], (0.05, 0))
-        ax.text(x + dx, y + dy, s["scene"], fontsize=8, color=INK2, va="center", ha="right" if dx < 0 else "left")
-    ax.set_xlim(0, 2.5)
+        ax.text(x + dx / 100, y + dy, s["scene"], fontsize=8, color=INK2, va="center", ha="right" if dx < 0 else "left")
+    ax.set_xlim(0, 0.025)
     ax.set_ylim(0.3, 0.85)
-    ax.set_xlabel("Median Range Error Of The Re-Simulated Sweep (cm)", fontsize=9.5, color=INK)
+    ax.set_xlabel("Median squared range error (m²)", fontsize=9.5, color=INK)
     ax.set_ylabel("Agreement F1, Recorded Pose", fontsize=9.5, color=INK)
-    ax.text(0.98, 0.95, f"Spearman ρ = {rc['spearman_rangeerr_vs_f1']:.2f}, p = {rc['p']:.3f}\n"
+    ax.text(0.98, 0.95, f"Spearman ρ = {rc['spearman_rangeerr_vs_f1']:.3f}, p = {rc['p']:.3f}\n"
             f"Kendall τ = {rc['kendall']:.2f}, n = {rc['n_scenes']} scenes",
             transform=ax.transAxes, ha="right", va="top", fontsize=8.5, color=INK)
     title(ax, "Rendering Fidelity Vs Agreement, Per Scene", "SplatAD, v0.2 scorer.")
@@ -160,36 +161,26 @@ def fidelity(root, out):
 
 
 def confidence(root, out):
+    # Only the recall comparison is drawn. The share of matched pairs with a lower re-simulated score is not:
+    # pairs need real >= 0.5 but re-simulated only >= 0.3, so that share is biased upward by construction.
     cc = json.load(open(root / "results/v0.3/run1_splatad/summary.json"))["confidence_check"]
-    fig, (a, b) = plt.subplots(1, 2, figsize=(10.5, 3.6), dpi=200, gridspec_kw={"wspace": 0.3})
+    fig, b = plt.subplots(figsize=(6.4, 3.6), dpi=200)
     xs = [0, 1, 2, 3, 4.5]
-    for ax in (a, b):
-        base(ax)
-        ax.set_xticks(xs, [p[1] for p in ALL], fontsize=8.5, color=INK)
-        ax.set_xlim(-0.5, 5.2)
-    lower = [cc[f"any_{k}"]["frac_pairs_render_lower"] for k, _ in ALL]
-    a.scatter(xs, lower, s=46, color=BLUE, zorder=3)
-    for x, v, (k, _) in zip(xs, lower, ALL):
-        a.text(x, v + 0.04, f"{v:.0%}", ha="center", fontsize=8.5, color=INK)
-    a.axhline(0.5, color=INK2, lw=1, ls=(0, (4, 3)))
-    a.text(5.15, 0.52, "No Systematic Shift", ha="right", fontsize=8, color=INK2)
-    a.set_ylim(0, 1)
-    a.yaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0))
-    a.set_ylabel("Matched Pairs With A Lower\nRe-Simulated Score", fontsize=9.5, color=INK)
-    title(a, "a  Scores Drop On Matched Objects")
+    base(b)
+    b.set_xticks(xs, [p[1] for p in ALL], fontsize=8.5, color=INK)
     strict = [cc[f"any_{k}"]["recall_strict"] for k, _ in ALL]
     len_ = [cc[f"any_{k}"]["recall_lenient"] for k, _ in ALL]
     for x, s_, l_ in zip(xs, strict, len_):
         b.plot([x, x], [s_, l_], color=GRID, lw=3, zorder=1)
     b.scatter(xs, strict, s=46, color=BLUE, zorder=3)
     b.scatter(xs, len_, s=46, color=ORANGE, zorder=3)
-    b.text(xs[-1] + 0.2, strict[-1], "Both ≥ 0.5", fontsize=8.5, color=INK, va="center")
+    b.text(xs[-1] + 0.2, strict[-1], "Re-Simulated ≥ 0.5", fontsize=8.5, color=INK, va="center")
     b.text(xs[-1] + 0.2, len_[-1], "Re-Simulated ≥ 0.3", fontsize=8.5, color=INK, va="center")
-    b.set_xlim(-0.5, 6.2)
+    b.set_xlim(-0.5, 6.4)
     b.set_ylim(0, 1)
     b.set_ylabel("Recall Of Real-Sweep Detections", fontsize=9.5, color=INK)
-    title(b, "b  Lowering The Threshold Recovers Some Misses")
-    fig.text(0.01, -0.04, "Real-sweep detections at score ≥ 0.5 are the reference. SplatAD, class-agnostic, v0.3 scorer.", fontsize=8, color=INK2)
+    title(b, "Lowering The Threshold Recovers About Half The Misses")
+    fig.text(0.01, -0.04, "Reference: real-sweep detections at score ≥ 0.5. SplatAD, class-agnostic, v0.3 scorer.", fontsize=8, color=INK2)
     save(fig, out, "confidence.png")
 
 

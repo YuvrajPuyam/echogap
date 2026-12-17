@@ -142,15 +142,16 @@ def write_markdown(summary, lsum, out, title):
 def plot(summary, out, title):
     fig, ax = plt.subplots(figsize=(7, 5))
     offs = sorted({s["offset"] for s in summary.values()})
+    axis = 0 if any(o[0] for o in offs) else 1
     for thr in PROTOCOL["score_thresholds"]:
         for mode in PROTOCOL["modes"]:
-            pts = [(o[1], summary[f"thr{thr}_{mode}_{o}"]) for o in offs if o[0] == 0 and o[2] == 0]
+            pts = [(o[axis], summary[f"thr{thr}_{mode}_{o}"]) for o in offs if o[1-axis] == 0 and o[2] == 0]
             if not pts:
                 continue
             xs, ys = [p[0] for p in pts], [p[1]["f1"] for p in pts]
             lo, hi = [p[1]["f1_lo"] for p in pts], [p[1]["f1_hi"] for p in pts]
             ax.errorbar(xs, ys, yerr=[np.subtract(ys, lo), np.subtract(hi, ys)], marker="o", capsize=3, label=f"thr {thr}, {mode}")
-    ax.set_xlabel("lateral sensor displacement (m)")
+    ax.set_xlabel("Lidar x offset (m, positive left)" if axis == 0 else "Lidar y offset (m, positive backward)")
     ax.set_ylabel("detection agreement F1 (real vs rendered)")
     ax.set_title(title + "\n95% CI: scene-level bootstrap", fontsize=10)
     ax.set_ylim(0, 1)
